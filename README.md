@@ -116,7 +116,7 @@ pcgcv2_reduction_energie/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
-├── notebooks/                                   # notebooks Kaggle exécutés (sorties conservées)
+├── notebooks/                                   # notebooks Kaggle exécutés (sorties conservées, images allégées)
 │   ├── 01_energy_profiling_gpu_cpu.ipynb        # profil énergétique GPU + CPU par module
 │   ├── 02_scaling_factor_postprocessing_MVUB.ipynb
 │   ├── 03_scaling_factor_postprocessing_8iVFB.ipynb
@@ -135,8 +135,10 @@ pcgcv2_reduction_energie/
 │   ├── scaling_factor/{MVUB, 8iVFB, Owlii}/
 │   └── postprocessing/{MVUB, 8iVFB, Owlii}/
 ├── docs/                                        # méthodologie détaillée
-└── tools/                                       # extraction des résultats depuis les notebooks
+└── tools/                                       # extraction des résultats, allègement des images des notebooks
 ```
+
+Les images intégrées aux notebooks 02 à 04 ont été réduites (JPEG, 1 100 px de large) pour que GitHub puisse les afficher ; les figures en pleine résolution sont dans `results/`.
 
 Chaque notebook se lit de haut en bas : installation, métriques (cellules M), `scaling_factor` (cellules S), post-traitement (cellules P). Les noms des fichiers de `results/` reprennent ces numéros de cellules (par ex. `S4_graphes_01.png`, `P4_<nuage>_A_debit_qualite.png`).
 
