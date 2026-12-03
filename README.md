@@ -18,7 +18,6 @@ Les expériences portent sur **12 nuages de points** issus de trois jeux de donn
 - [Jeux de données](#jeux-de-données)
 - [Organisation du dépôt](#organisation-du-dépôt)
 - [Reproduire les expériences](#reproduire-les-expériences)
-- [Limites](#limites)
 - [Références](#références)
 
 ---
