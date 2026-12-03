@@ -5,8 +5,8 @@
 Les expériences portent sur **12 nuages de points** issus de trois jeux de données de référence (MVUB, 8iVFB, Owlii), aux 7 débits de PCGCv2 (r1 à r7).
 
 <p align="center">
-  <img src="docs/images/loot_s0.25_avant_apres.png" width="760" alt="loot, scaling_factor = 0.25, original, avant et après reconstruction">
-  <br><em>loot (8iVFB), <code>scaling_factor</code> = 0.25, débit r7 (0,029 bpp). À gauche l'original (805 285 points) ; au centre le nuage décodé avant reconstruction (57 947 points, surface réduite à une grille de points espacés) ; à droite après reconstruction (805 285 points), D1 +6,20 dB. En bas : zoom sur le visage et le torse.</em>
+  <img src="docs/images/soldier_s0.25_avant_apres.png" width="760" alt="soldier, scaling_factor = 0.25, original, avant et après reconstruction">
+  <br><em>soldier (8iVFB), <code>scaling_factor</code> = 0.25, débit r7 (0,028 bpp). À gauche l'original (1 089 091 points) ; au centre le nuage décodé avant reconstruction (79 161 points, surface réduite à une grille de points espacés) ; à droite après reconstruction (1 089 091 points), D1 +5,42 dB. En bas : zoom sur le visage et le torse.</em>
 </p>
 
 ---
