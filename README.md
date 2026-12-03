@@ -5,8 +5,8 @@
 Les expériences portent sur **12 nuages de points** issus de trois jeux de données de référence (MVUB, 8iVFB, Owlii), aux 7 débits de PCGCv2 (r1 à r7).
 
 <p align="center">
-  <img src="results/postprocessing/8iVFB/figures/P5_soldier_s0.5_avant_apres.png" width="620" alt="soldier, scaling_factor = 0.5, avant et après reconstruction">
-  <br><em>soldier (8iVFB), <code>scaling_factor</code> = 0.5, débit r7 : original, nuage décodé avant reconstruction, puis après reconstruction. Lignes 3 et 4 : cartes d'erreur D1 et de trous.</em>
+  <img src="docs/images/loot_s0.5_avant_apres.png" width="760" alt="loot, scaling_factor = 0.5, original, avant et après reconstruction">
+  <br><em>loot (8iVFB), <code>scaling_factor</code> = 0.5, débit r7 (0,107 bpp). À gauche l'original (805 285 points) ; au centre le nuage décodé avant reconstruction (222 210 points, surface en grille trouée) ; à droite après reconstruction (805 285 points), D1 +6,05 dB. En bas : zoom sur le visage et le torse.</em>
 </p>
 
 ---
@@ -45,27 +45,29 @@ Le gain d'énergie grandit avec la taille du nuage (vox9 → vox10 → vox11), m
 
 ### 3. Le post-traitement récupère une grande partie de la qualité
 
-PSNR D1 et MS-SSIM par projection au débit r7, **moyenne des 4 nuages de chaque jeu** (12 nuages au total), avant → après reconstruction :
+PSNR D1 et SSIM par projection au débit r7, **moyenne des 4 nuages de chaque jeu** (12 nuages au total), avant → après reconstruction :
 
-| Jeu (dense : D1 / MS-SSIM) | `s` | D1 (dB) avant → après | Écart au dense après | MS-SSIM avant → après |
+| Jeu (dense : D1 / SSIM) | `s` | D1 (dB) avant → après | Écart D1 au dense après | SSIM avant → après |
 |---|:---:|:---:|:---:|:---:|
-| **MVUB** (66,81 dB / 0,949) | 0.75 | 59,64 → **64,60** | −2,21 dB | 0,719 → **0,923** |
-| | 0.5 | 56,88 → **62,27** | −4,54 dB | 0,685 → **0,875** |
-| | 0.25 | 52,08 → **57,16** | −9,65 dB | 0,447 → **0,797** |
-| **8iVFB** (75,01 dB / 0,987) | 0.75 | 65,89 → **71,44** | −3,57 dB | 0,740 → **0,957** |
-| | 0.5 | 63,07 → **68,85** | −6,17 dB | 0,719 → **0,918** |
-| | 0.25 | 58,13 → **63,54** | −11,47 dB | 0,472 → **0,897** |
-| **Owlii** (82,69 dB / 0,995) | 0.75 | 72,04 → **78,70** | −4,00 dB | 0,745 → **0,977** |
-| | 0.5 | 69,20 → **76,26** | −6,44 dB | 0,735 → **0,945** |
-| | 0.25 | 64,35 → **72,09** | −10,61 dB | 0,491 → **0,934** |
+| **MVUB** (66,81 dB / 0,9109) | 0.75 | 59,64 → **64,60** | −2,21 dB | 0,0656 → **0,8693** |
+| | 0.5 | 56,88 → **62,27** | −4,54 dB | 0,0451 → **0,8125** |
+| | 0.25 | 52,08 → **57,16** | −9,65 dB | 0,0624 → **0,7195** |
+| **8iVFB** (75,01 dB / 0,9765) | 0.75 | 65,89 → **71,44** | −3,57 dB | 0,0378 → **0,8943** |
+| | 0.5 | 63,07 → **68,85** | −6,17 dB | 0,0257 → **0,7945** |
+| | 0.25 | 58,13 → **63,54** | −11,47 dB | 0,0395 → **0,8152** |
+| **Owlii** (82,69 dB / 0,9918) | 0.75 | 72,04 → **78,70** | −4,00 dB | 0,0341 → **0,9490** |
+| | 0.5 | 69,20 → **76,26** | −6,44 dB | 0,0278 → **0,8520** |
+| | 0.25 | 64,35 → **72,09** | −10,61 dB | 0,0437 → **0,8678** |
+
+Le SSIM par projection compare des cartes de profondeur du nuage vu sous 6 angles : il pénalise fortement les trous de la surface décodée (entre 0,03 et 0,07 en moyenne avant reconstruction) et montre clairement leur comblement par le post-traitement.
 
 Part de l'écart au dense récupérée par la reconstruction, (après − avant) / (dense − avant) :
 
-| Jeu | D1 (s = 0.75 / 0.5 / 0.25) | MS-SSIM proj. (s = 0.75 / 0.5 / 0.25) |
+| Jeu | D1 (s = 0.75 / 0.5 / 0.25) | SSIM proj. (s = 0.75 / 0.5 / 0.25) |
 |---|:---:|:---:|
-| MVUB | 69 % / 54 % / 35 % | 89 % / 72 % / 70 % |
-| 8iVFB | 61 % / 48 % / 32 % | 88 % / 74 % / 82 % |
-| Owlii | 63 % / 52 % / 42 % | 93 % / 81 % / 88 % |
+| MVUB | 69,3 % / 54,3 % / 34,5 % | 95,1 % / 88,6 % / 77,4 % |
+| 8iVFB | 60,8 % / 48,4 % / 32,0 % | 91,2 % / 80,9 % / 82,8 % |
+| Owlii | 62,5 % / 52,3 % / 42,2 % | 95,5 % / 85,5 % / 86,9 % |
 
 Sources : `results/postprocessing/<jeu>/tables/avant_apres_moyenne_r7.csv` et `part_ecart_recuperee_r7.csv`.
 
