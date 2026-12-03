@@ -166,20 +166,7 @@ python -u reconstruction_experiment.py
 
 Les scripts lisent les nuages et les poids aux emplacements utilisés sur Kaggle (`/tmp/work/...`) : adapter ces chemins ou les variables `SCENES`, `RES` et `OUT` à votre machine.
 
----
 
-## Limites
-
-- **Périmètre de l'énergie.** L'énergie GPU est celle de la carte entière (NVML) ; l'énergie CPU est celle du package CPU de l'hôte Windows (HWiNFO) et inclut l'activité de fond. Les deux ont été mesurées sur des machines différentes (Kaggle et PC local) : leur somme est une estimation.
-- **Horodatages HWiNFO reconstruits.** Les logs CPU présentaient des ruptures d'horodatage ; les fractions de seconde ont été reconstruites selon une hypothèse (zéros de tête manquants) qui fait disparaître toutes les ruptures, mais qui n'a pas été vérifiée de façon indépendante. Les valeurs CPU sont donc **provisoires**.
-- **`scaling_factor` mesuré sur un nuage par jeu** (andrew, redandblack, basketball_player). Le post-traitement couvre les 12 nuages, au débit r7.
-- **Hyper-paramètres du post-traitement** réglés sur 8iVFB (longdress, loot) puis appliqués tels quels à MVUB et Owlii.
-- **Coût énergétique du post-traitement** non inclus dans les tableaux de qualité ci-dessus ; il apparaît dans les figures `P4_<nuage>_C` et `_D`.
-- **Plane-to-plane** est peu sensible aux trous : sa « part récupérée » peut être négative à `s` = 0.5 et 0.25. À interpréter avec prudence.
-- **Résultats extraits des sorties des notebooks** : les fichiers bruts par répétition (`*_raw.csv`) ne sont pas disponibles. Voir [results/README.md](results/README.md).
-- **FLOPs.** Le décompte analytique (2 × MACs des convolutions) donne 31,4 GFLOPs à l'encodage et 127,2 au décodage pour redandblack, contre 17,5 et 60 dans l'article : les conventions de comptage diffèrent ([tableau](results/energy/gpu/tables/05_controle_flops_vs_papier.csv)).
-
----
 
 ## Références
 
