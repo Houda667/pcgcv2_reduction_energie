@@ -1,0 +1,84 @@
+Using /root/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /root/.cache/torch_extensions/py38_cu116/torchac_backend/build.ninja...
+Building extension module torchac_backend...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module torchac_backend...
+{
+ "gpu": "Tesla T4",
+ "driver": "580.178.04",
+ "power_limit_w": 70.0,
+ "torch": "1.13.1+cu116",
+ "me": "0.5.4",
+ "python": "3.8.20",
+ "has_energy_counter": true,
+ "has_rapl": false,
+ "cpu_w_assumed": NaN,
+ "scales": [
+  1.0,
+  0.75,
+  0.5,
+  0.25
+ ],
+ "rates": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7"
+ ],
+ "scenes": [
+  "andrew_vox9_frame0000"
+ ],
+ "n_repeat": 7,
+ "window_s": 2.0,
+ "cooldown_s": 20.0,
+ "date": "2026-12-01 11:00:55"
+}
+
+================ SCENE andrew_vox9_frame0000 : 279,664 points ================
+
+######## scaling_factor = 1.0 : pause de 20 s (refroidissement) ########
+puissance GPU au repos : 31.0 W | points apres reduction : 279,664 (100.0 %)
+  andrew_vox9_frame0000 s=1.0 r1 | bpp=0.026 D1=56.16 dB D2=59.37 dB P2Plane=0.7318 SSIMproj=0.7630 MS-SSIMproj=0.8038 | enc 0.153 s / 7.03 J | dec 0.347 s / 19.02 J
+  andrew_vox9_frame0000 s=1.0 r2 | bpp=0.046 D1=59.84 dB D2=63.55 dB P2Plane=0.7504 SSIMproj=0.8088 MS-SSIMproj=0.8555 | enc 0.155 s / 7.40 J | dec 0.350 s / 19.60 J
+  andrew_vox9_frame0000 s=1.0 r3 | bpp=0.091 D1=63.10 dB D2=65.85 dB P2Plane=0.7698 SSIMproj=0.8503 MS-SSIMproj=0.9018 | enc 0.156 s / 7.98 J | dec 0.356 s / 20.18 J
+  andrew_vox9_frame0000 s=1.0 r4 | bpp=0.148 D1=64.64 dB D2=67.73 dB P2Plane=0.7903 SSIMproj=0.8731 MS-SSIMproj=0.9224 | enc 0.159 s / 8.29 J | dec 0.372 s / 21.44 J
+  andrew_vox9_frame0000 s=1.0 r5 | bpp=0.241 D1=65.93 dB D2=69.27 dB P2Plane=0.8115 SSIMproj=0.8959 MS-SSIMproj=0.9396 | enc 0.159 s / 7.99 J | dec 0.363 s / 20.80 J
+  andrew_vox9_frame0000 s=1.0 r6 | bpp=0.300 D1=66.32 dB D2=69.75 dB P2Plane=0.8183 SSIMproj=0.9008 MS-SSIMproj=0.9431 | enc 0.161 s / 8.36 J | dec 0.370 s / 21.39 J
+  andrew_vox9_frame0000 s=1.0 r7 | bpp=0.368 D1=66.68 dB D2=70.23 dB P2Plane=0.8252 SSIMproj=0.9067 MS-SSIMproj=0.9472 | enc 0.160 s / 7.75 J | dec 0.363 s / 20.58 J
+
+######## scaling_factor = 0.75 : pause de 20 s (refroidissement) ########
+puissance GPU au repos : 35.8 W | points apres reduction : 155,044 (55.4 %)
+  andrew_vox9_frame0000 s=0.75 r1 | bpp=0.018 D1=53.41 dB D2=56.65 dB P2Plane=0.6767 SSIMproj=0.0522 MS-SSIMproj=0.5904 | enc 0.144 s / 6.92 J | dec 0.246 s / 13.19 J
+  andrew_vox9_frame0000 s=0.75 r2 | bpp=0.029 D1=56.34 dB D2=59.91 dB P2Plane=0.6890 SSIMproj=0.0544 MS-SSIMproj=0.6396 | enc 0.143 s / 6.83 J | dec 0.244 s / 13.00 J
+  andrew_vox9_frame0000 s=0.75 r3 | bpp=0.055 D1=58.60 dB D2=62.44 dB P2Plane=0.7102 SSIMproj=0.0589 MS-SSIMproj=0.6831 | enc 0.146 s / 6.73 J | dec 0.249 s / 13.38 J
+  andrew_vox9_frame0000 s=0.75 r4 | bpp=0.088 D1=59.07 dB D2=63.92 dB P2Plane=0.7260 SSIMproj=0.0619 MS-SSIMproj=0.6994 | enc 0.145 s / 7.33 J | dec 0.245 s / 12.92 J
+  andrew_vox9_frame0000 s=0.75 r5 | bpp=0.141 D1=59.46 dB D2=64.52 dB P2Plane=0.7396 SSIMproj=0.0652 MS-SSIMproj=0.7163 | enc 0.147 s / 6.74 J | dec 0.245 s / 13.18 J
+  andrew_vox9_frame0000 s=0.75 r6 | bpp=0.174 D1=59.54 dB D2=64.64 dB P2Plane=0.7423 SSIMproj=0.0663 MS-SSIMproj=0.7205 | enc 0.147 s / 7.27 J | dec 0.248 s / 12.94 J
+  andrew_vox9_frame0000 s=0.75 r7 | bpp=0.213 D1=59.61 dB D2=64.70 dB P2Plane=0.7455 SSIMproj=0.0674 MS-SSIMproj=0.7240 | enc 0.147 s / 7.03 J | dec 0.251 s / 13.27 J
+
+######## scaling_factor = 0.5 : pause de 20 s (refroidissement) ########
+puissance GPU au repos : 35.9 W | points apres reduction : 67,852 (24.3 %)
+  andrew_vox9_frame0000 s=0.5 r1 | bpp=0.010 D1=49.90 dB D2=52.14 dB P2Plane=0.6947 SSIMproj=0.0492 MS-SSIMproj=0.5419 | enc 0.125 s / 4.88 J | dec 0.187 s / 8.02 J
+  andrew_vox9_frame0000 s=0.5 r2 | bpp=0.015 D1=53.30 dB D2=55.71 dB P2Plane=0.7146 SSIMproj=0.0454 MS-SSIMproj=0.5833 | enc 0.126 s / 4.92 J | dec 0.185 s / 8.10 J
+  andrew_vox9_frame0000 s=0.5 r3 | bpp=0.027 D1=55.52 dB D2=58.09 dB P2Plane=0.7356 SSIMproj=0.0449 MS-SSIMproj=0.6346 | enc 0.128 s / 4.89 J | dec 0.188 s / 8.13 J
+  andrew_vox9_frame0000 s=0.5 r4 | bpp=0.042 D1=56.28 dB D2=59.94 dB P2Plane=0.7548 SSIMproj=0.0466 MS-SSIMproj=0.6527 | enc 0.126 s / 4.90 J | dec 0.184 s / 8.08 J
+  andrew_vox9_frame0000 s=0.5 r5 | bpp=0.066 D1=56.74 dB D2=61.37 dB P2Plane=0.7717 SSIMproj=0.0468 MS-SSIMproj=0.6734 | enc 0.127 s / 4.86 J | dec 0.187 s / 8.08 J
+  andrew_vox9_frame0000 s=0.5 r6 | bpp=0.081 D1=56.85 dB D2=61.78 dB P2Plane=0.7761 SSIMproj=0.0471 MS-SSIMproj=0.6776 | enc 0.127 s / 4.88 J | dec 0.186 s / 8.15 J
+  andrew_vox9_frame0000 s=0.5 r7 | bpp=0.098 D1=56.87 dB D2=61.96 dB P2Plane=0.7776 SSIMproj=0.0472 MS-SSIMproj=0.6819 | enc 0.127 s / 4.99 J | dec 0.188 s / 8.13 J
+
+######## scaling_factor = 0.25 : pause de 20 s (refroidissement) ########
+puissance GPU au repos : 36.5 W | points apres reduction : 16,683 (6.0 %)
+  andrew_vox9_frame0000 s=0.25 r1 | bpp=0.005 D1=43.58 dB D2=46.10 dB P2Plane=0.6503 SSIMproj=0.0791 MS-SSIMproj=0.3282 | enc 0.107 s / 3.99 J | dec 0.123 s / 4.69 J
+  andrew_vox9_frame0000 s=0.25 r2 | bpp=0.006 D1=47.18 dB D2=47.71 dB P2Plane=0.6707 SSIMproj=0.0724 MS-SSIMproj=0.3541 | enc 0.106 s / 4.00 J | dec 0.122 s / 4.64 J
+  andrew_vox9_frame0000 s=0.25 r3 | bpp=0.010 D1=50.21 dB D2=51.29 dB P2Plane=0.7019 SSIMproj=0.0629 MS-SSIMproj=0.3935 | enc 0.104 s / 3.86 J | dec 0.121 s / 4.62 J
+  andrew_vox9_frame0000 s=0.25 r4 | bpp=0.013 D1=51.33 dB D2=53.07 dB P2Plane=0.7203 SSIMproj=0.0637 MS-SSIMproj=0.4083 | enc 0.104 s / 3.94 J | dec 0.120 s / 4.64 J
+  andrew_vox9_frame0000 s=0.25 r5 | bpp=0.019 D1=51.88 dB D2=54.31 dB P2Plane=0.7337 SSIMproj=0.0620 MS-SSIMproj=0.4285 | enc 0.104 s / 3.87 J | dec 0.121 s / 4.61 J
+  andrew_vox9_frame0000 s=0.25 r6 | bpp=0.023 D1=52.05 dB D2=54.77 dB P2Plane=0.7402 SSIMproj=0.0617 MS-SSIMproj=0.4328 | enc 0.104 s / 3.85 J | dec 0.120 s / 4.64 J
+  andrew_vox9_frame0000 s=0.25 r7 | bpp=0.028 D1=52.12 dB D2=55.05 dB P2Plane=0.7436 SSIMproj=0.0623 MS-SSIMproj=0.4377 | enc 0.105 s / 3.93 J | dec 0.121 s / 4.61 J
+
+TERMINE. Fichiers : /kaggle/working/scaling_mvub/scaling_raw.csv /kaggle/working/scaling_mvub/scaling_quality.csv
+

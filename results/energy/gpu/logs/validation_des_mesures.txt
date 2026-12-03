@@ -1,0 +1,33 @@
+Décodeur : Σ modules isolés = 108 % du total (moyenne scènes/débits) ; mode pipeline : Σ sondes = 99 % + résiduel 1 %. Surcoût du mode isolé = 9 % du total.
+-> L'écart >100 % du mode isolé n'est PAS de l'énergie supplémentaire du codec : c'est le coût de reconstruction à froid des cartes de voisinage par fresh(). Pour les rapports : utiliser le mode pipeline pour la répartition réelle, le mode isolé pour le coût intrinsèque d'un module.
+
+Git PCGCv2 : NON DISPONIBLE (archive sans .git) -> noter l'URL et le SHA du dépôt PCGCv2 d'origine | remote : None | modifications locales : False
+Empreintes sha256[:16] : {
+ "pcc_model.py": "4f4f59e0137302f2",
+ "coder.py": "f89a76d91276bc2b",
+ "data_utils.py": "1ea655437176323f",
+ "test.py": "09645ca70de6f80f",
+ "tmc3": "65355b7065ded3dc",
+ "pc_error_d": "758e1d7a744bfae3",
+ "ckpts/r1_0.025bpp.pth": "a252833dad6d1f1c",
+ "ckpts/r2_0.05bpp.pth": "5467d26edbe6d7b6",
+ "ckpts/r3_0.10bpp.pth": "d29ec4836a51cf63",
+ "ckpts/r4_0.15bpp.pth": "c4f1aba300576c06",
+ "ckpts/r5_0.25bpp.pth": "745891986f5086ba",
+ "ckpts/r6_0.3bpp.pth": "c73f46a9c22e25e7",
+ "ckpts/r7_0.4bpp.pth": "aefea7b5d42001bc"
+}
+Granularité réelle du capteur NVML (sous charge) : {
+ "energy_counter_mJ": {
+  "update_period_ms": 99.6204540006147,
+  "n_changes": 12,
+  "min_step": 2698.0
+ },
+ "power_mW": {
+  "update_period_ms": 99.104086000807,
+  "n_changes": 10,
+  "min_step": 196.0
+ },
+ "poll_s": 0.0005
+}
+

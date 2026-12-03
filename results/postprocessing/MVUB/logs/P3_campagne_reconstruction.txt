@@ -1,0 +1,223 @@
+Using /root/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /root/.cache/torch_extensions/py38_cu116/torchac_backend/build.ninja...
+Building extension module torchac_backend...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module torchac_backend...
+{
+ "gpu": "Tesla T4",
+ "driver": "580.178.04",
+ "power_limit_w": 70.0,
+ "torch": "1.13.1+cu116",
+ "me": "0.5.4",
+ "python": "3.8.20",
+ "has_energy_counter": true,
+ "has_rapl": false,
+ "cpu_w_assumed": 65.0,
+ "scales": [
+  1.0,
+  0.75,
+  0.5,
+  0.25
+ ],
+ "rates": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7"
+ ],
+ "scenes": [
+  "andrew_vox9_frame0000",
+  "david_vox9_frame0000",
+  "phil_vox9_frame0139",
+  "sarah_vox9_frame0023"
+ ],
+ "n_repeat": 5,
+ "window_s": 2.0,
+ "cooldown_s": 20.0,
+ "date": "2026-12-01 11:27:30",
+ "methode": "plan local GPU (postproc_v2.plane_upsample_grid_torch)",
+ "params": {
+  "0.75": {
+   "kd_k": 16,
+   "grid_r": 2,
+   "ratio": 0.856,
+   "iters": 2,
+   "r2": 2
+  },
+  "0.5": {
+   "kd_k": 16,
+   "grid_r": 1,
+   "ratio": 0.738,
+   "iters": 2,
+   "r2": 2
+  },
+  "0.25": {
+   "kd_k": 12,
+   "grid_r": 1,
+   "ratio": 0.65,
+   "iters": 1,
+   "r2": 2
+  }
+ }
+}
+
+================ SCENE andrew_vox9_frame0000 : 279,664 points ================
+
+######## s = 1.0 | GPU au repos 31.8 W | points traites 279,664 ########
+  andrew_vox9_frame0000 s=1.0 r1 | bpp 0.026 | pts 279,664 -> 279,664 | D1 56.16 -> 56.16 | D2 59.37 -> 59.37 | P2Plane 0.732 -> 0.732 | MS-SSIM proj 0.804 -> 0.804 | enc 0.150 s 7.2 J | dec 0.346 s 19.2 J | reco 0.000 s 0.0 J
+  andrew_vox9_frame0000 s=1.0 r2 | bpp 0.046 | pts 279,664 -> 279,664 | D1 59.84 -> 59.84 | D2 63.55 -> 63.55 | P2Plane 0.750 -> 0.750 | MS-SSIM proj 0.855 -> 0.855 | enc 0.150 s 7.2 J | dec 0.349 s 19.8 J | reco 0.000 s 0.0 J
+  andrew_vox9_frame0000 s=1.0 r3 | bpp 0.091 | pts 279,664 -> 279,664 | D1 63.10 -> 63.10 | D2 65.85 -> 65.85 | P2Plane 0.770 -> 0.770 | MS-SSIM proj 0.902 -> 0.902 | enc 0.152 s 7.8 J | dec 0.356 s 20.2 J | reco 0.000 s 0.0 J
+  andrew_vox9_frame0000 s=1.0 r4 | bpp 0.148 | pts 279,664 -> 279,664 | D1 64.64 -> 64.64 | D2 67.73 -> 67.73 | P2Plane 0.790 -> 0.790 | MS-SSIM proj 0.922 -> 0.922 | enc 0.154 s 8.0 J | dec 0.369 s 21.2 J | reco 0.000 s 0.0 J
+  andrew_vox9_frame0000 s=1.0 r5 | bpp 0.241 | pts 279,664 -> 279,664 | D1 65.93 -> 65.93 | D2 69.27 -> 69.27 | P2Plane 0.812 -> 0.812 | MS-SSIM proj 0.940 -> 0.940 | enc 0.155 s 7.6 J | dec 0.359 s 20.3 J | reco 0.000 s 0.0 J
+  andrew_vox9_frame0000 s=1.0 r6 | bpp 0.300 | pts 279,664 -> 279,664 | D1 66.32 -> 66.32 | D2 69.75 -> 69.75 | P2Plane 0.818 -> 0.818 | MS-SSIM proj 0.943 -> 0.943 | enc 0.155 s 8.0 J | dec 0.365 s 20.9 J | reco 0.000 s 0.0 J
+  andrew_vox9_frame0000 s=1.0 r7 | bpp 0.368 | pts 279,664 -> 279,664 | D1 66.68 -> 66.68 | D2 70.23 -> 70.23 | P2Plane 0.825 -> 0.825 | MS-SSIM proj 0.947 -> 0.947 | enc 0.155 s 8.1 J | dec 0.357 s 20.4 J | reco 0.000 s 0.0 J
+
+######## s = 0.75 | GPU au repos 35.4 W | points traites 155,044 ########
+/tmp/work/PCGCv2/postproc_v2.py:207: UserWarning: scatter_reduce() is in beta and the API may change at any time. (Triggered internally at ../aten/src/ATen/native/TensorAdvancedIndexing.cpp:1615.)
+  seg_min = torch.full((n,), float("inf"), device=dev).scatter_reduce(0, parent, score, reduce="amin", include_self=True)
+  andrew_vox9_frame0000 s=0.75 r1 | bpp 0.018 | pts 155,044 -> 279,664 | D1 53.41 -> 53.76 | D2 56.65 -> 57.03 | P2Plane 0.677 -> 0.710 | MS-SSIM proj 0.590 -> 0.763 | enc 0.147 s 7.8 J | dec 0.252 s 13.5 J | reco 0.187 s 12.4 J | IoU GPU/numpy 1.0000
+  andrew_vox9_frame0000 s=0.75 r2 | bpp 0.029 | pts 155,044 -> 279,664 | D1 56.34 -> 57.42 | D2 59.91 -> 60.51 | P2Plane 0.689 -> 0.727 | MS-SSIM proj 0.640 -> 0.822 | enc 0.147 s 7.9 J | dec 0.251 s 13.3 J | reco 0.186 s 12.2 J
+  andrew_vox9_frame0000 s=0.75 r3 | bpp 0.055 | pts 155,044 -> 279,664 | D1 58.60 -> 61.20 | D2 62.44 -> 63.42 | P2Plane 0.710 -> 0.748 | MS-SSIM proj 0.683 -> 0.873 | enc 0.145 s 7.8 J | dec 0.252 s 13.5 J | reco 0.188 s 12.2 J
+  andrew_vox9_frame0000 s=0.75 r4 | bpp 0.088 | pts 155,044 -> 279,664 | D1 59.07 -> 62.43 | D2 63.92 -> 65.24 | P2Plane 0.726 -> 0.765 | MS-SSIM proj 0.699 -> 0.894 | enc 0.149 s 7.9 J | dec 0.250 s 13.4 J | reco 0.189 s 12.4 J
+  andrew_vox9_frame0000 s=0.75 r5 | bpp 0.141 | pts 155,044 -> 279,664 | D1 59.46 -> 63.77 | D2 64.52 -> 66.66 | P2Plane 0.740 -> 0.781 | MS-SSIM proj 0.716 -> 0.916 | enc 0.149 s 8.0 J | dec 0.254 s 13.3 J | reco 0.189 s 12.5 J
+  andrew_vox9_frame0000 s=0.75 r6 | bpp 0.174 | pts 155,044 -> 279,664 | D1 59.54 -> 64.14 | D2 64.64 -> 67.08 | P2Plane 0.742 -> 0.786 | MS-SSIM proj 0.720 -> 0.922 | enc 0.149 s 7.8 J | dec 0.247 s 13.3 J | reco 0.191 s 12.6 J
+  andrew_vox9_frame0000 s=0.75 r7 | bpp 0.213 | pts 155,044 -> 279,664 | D1 59.61 -> 64.46 | D2 64.70 -> 67.47 | P2Plane 0.745 -> 0.791 | MS-SSIM proj 0.724 -> 0.926 | enc 0.150 s 7.9 J | dec 0.253 s 13.5 J | reco 0.191 s 12.6 J
+
+######## s = 0.5 | GPU au repos 35.1 W | points traites 67,852 ########
+  andrew_vox9_frame0000 s=0.5 r1 | bpp 0.010 | pts 67,852 -> 279,664 | D1 49.90 -> 49.91 | D2 52.14 -> 52.41 | P2Plane 0.695 -> 0.681 | MS-SSIM proj 0.542 -> 0.712 | enc 0.121 s 6.1 J | dec 0.189 s 8.3 J | reco 0.213 s 13.8 J | IoU GPU/numpy 0.9993
+  andrew_vox9_frame0000 s=0.5 r2 | bpp 0.015 | pts 67,852 -> 279,664 | D1 53.30 -> 54.03 | D2 55.71 -> 56.58 | P2Plane 0.715 -> 0.702 | MS-SSIM proj 0.583 -> 0.754 | enc 0.121 s 6.1 J | dec 0.190 s 8.2 J | reco 0.211 s 13.8 J
+  andrew_vox9_frame0000 s=0.5 r3 | bpp 0.027 | pts 67,852 -> 279,664 | D1 55.52 -> 57.49 | D2 58.09 -> 59.24 | P2Plane 0.736 -> 0.719 | MS-SSIM proj 0.635 -> 0.808 | enc 0.123 s 6.3 J | dec 0.188 s 8.2 J | reco 0.212 s 13.8 J
+  andrew_vox9_frame0000 s=0.5 r4 | bpp 0.042 | pts 67,852 -> 279,664 | D1 56.28 -> 59.56 | D2 59.94 -> 61.57 | P2Plane 0.755 -> 0.738 | MS-SSIM proj 0.653 -> 0.831 | enc 0.121 s 6.1 J | dec 0.186 s 8.1 J | reco 0.213 s 13.9 J
+  andrew_vox9_frame0000 s=0.5 r5 | bpp 0.066 | pts 67,852 -> 279,664 | D1 56.74 -> 61.38 | D2 61.37 -> 63.80 | P2Plane 0.772 -> 0.758 | MS-SSIM proj 0.673 -> 0.859 | enc 0.123 s 6.2 J | dec 0.188 s 8.1 J | reco 0.215 s 13.9 J
+  andrew_vox9_frame0000 s=0.5 r6 | bpp 0.081 | pts 67,852 -> 279,664 | D1 56.85 -> 61.92 | D2 61.78 -> 64.49 | P2Plane 0.776 -> 0.763 | MS-SSIM proj 0.678 -> 0.868 | enc 0.121 s 6.1 J | dec 0.187 s 8.0 J | reco 0.215 s 13.8 J
+  andrew_vox9_frame0000 s=0.5 r7 | bpp 0.098 | pts 67,852 -> 279,664 | D1 56.87 -> 62.12 | D2 61.96 -> 64.74 | P2Plane 0.778 -> 0.765 | MS-SSIM proj 0.682 -> 0.869 | enc 0.121 s 6.0 J | dec 0.185 s 7.8 J | reco 0.213 s 13.8 J
+
+######## s = 0.25 | GPU au repos 34.1 W | points traites 16,683 ########
+  andrew_vox9_frame0000 s=0.25 r1 | bpp 0.005 | pts 16,683 -> 279,664 | D1 43.58 -> 43.31 | D2 46.10 -> 46.90 | P2Plane 0.650 -> 0.619 | MS-SSIM proj 0.328 -> 0.598 | enc 0.106 s 4.4 J | dec 0.129 s 4.6 J | reco 0.013 s 0.7 J | IoU GPU/numpy 0.9996
+  andrew_vox9_frame0000 s=0.25 r2 | bpp 0.006 | pts 16,683 -> 279,664 | D1 47.18 -> 47.11 | D2 47.71 -> 48.75 | P2Plane 0.671 -> 0.639 | MS-SSIM proj 0.354 -> 0.649 | enc 0.107 s 4.4 J | dec 0.127 s 4.4 J | reco 0.013 s 0.7 J
+  andrew_vox9_frame0000 s=0.25 r3 | bpp 0.010 | pts 16,683 -> 279,664 | D1 50.21 -> 51.43 | D2 51.29 -> 53.36 | P2Plane 0.702 -> 0.677 | MS-SSIM proj 0.393 -> 0.709 | enc 0.107 s 4.4 J | dec 0.128 s 4.4 J | reco 0.013 s 0.7 J
+  andrew_vox9_frame0000 s=0.25 r4 | bpp 0.013 | pts 16,683 -> 279,664 | D1 51.33 -> 54.19 | D2 53.07 -> 55.76 | P2Plane 0.720 -> 0.693 | MS-SSIM proj 0.408 -> 0.743 | enc 0.106 s 4.4 J | dec 0.126 s 4.3 J | reco 0.013 s 0.7 J
+  andrew_vox9_frame0000 s=0.25 r5 | bpp 0.020 | pts 16,683 -> 279,664 | D1 51.88 -> 56.09 | D2 54.31 -> 57.91 | P2Plane 0.734 -> 0.706 | MS-SSIM proj 0.429 -> 0.776 | enc 0.107 s 4.5 J | dec 0.127 s 4.5 J | reco 0.013 s 0.7 J
+  andrew_vox9_frame0000 s=0.25 r6 | bpp 0.023 | pts 16,683 -> 279,664 | D1 52.05 -> 56.85 | D2 54.77 -> 58.82 | P2Plane 0.740 -> 0.711 | MS-SSIM proj 0.433 -> 0.792 | enc 0.106 s 4.4 J | dec 0.130 s 4.6 J | reco 0.013 s 0.7 J
+  andrew_vox9_frame0000 s=0.25 r7 | bpp 0.028 | pts 16,683 -> 279,664 | D1 52.12 -> 57.28 | D2 55.05 -> 59.31 | P2Plane 0.744 -> 0.712 | MS-SSIM proj 0.438 -> 0.788 | enc 0.107 s 4.4 J | dec 0.126 s 4.3 J | reco 0.013 s 0.7 J
+
+================ SCENE david_vox9_frame0000 : 330,797 points ================
+
+######## s = 1.0 | GPU au repos 32.5 W | points traites 330,797 ########
+  david_vox9_frame0000 s=1.0 r1 | bpp 0.028 | pts 330,797 -> 330,797 | D1 56.00 -> 56.00 | D2 60.14 -> 60.14 | P2Plane 0.768 -> 0.768 | MS-SSIM proj 0.809 -> 0.809 | enc 0.172 s 8.2 J | dec 0.408 s 22.8 J | reco 0.000 s 0.0 J
+  david_vox9_frame0000 s=1.0 r2 | bpp 0.048 | pts 330,797 -> 330,797 | D1 60.28 -> 60.28 | D2 63.90 -> 63.90 | P2Plane 0.778 -> 0.778 | MS-SSIM proj 0.862 -> 0.862 | enc 0.172 s 8.1 J | dec 0.406 s 22.5 J | reco 0.000 s 0.0 J
+  david_vox9_frame0000 s=1.0 r3 | bpp 0.093 | pts 330,797 -> 330,797 | D1 63.35 -> 63.35 | D2 66.23 -> 66.23 | P2Plane 0.795 -> 0.795 | MS-SSIM proj 0.901 -> 0.901 | enc 0.176 s 8.4 J | dec 0.416 s 23.2 J | reco 0.000 s 0.0 J
+  david_vox9_frame0000 s=1.0 r4 | bpp 0.153 | pts 330,797 -> 330,797 | D1 64.90 -> 64.90 | D2 68.20 -> 68.20 | P2Plane 0.817 -> 0.817 | MS-SSIM proj 0.924 -> 0.924 | enc 0.177 s 8.6 J | dec 0.410 s 22.6 J | reco 0.000 s 0.0 J
+  david_vox9_frame0000 s=1.0 r5 | bpp 0.247 | pts 330,797 -> 330,797 | D1 66.08 -> 66.08 | D2 69.74 -> 69.74 | P2Plane 0.835 -> 0.835 | MS-SSIM proj 0.938 -> 0.938 | enc 0.179 s 8.4 J | dec 0.416 s 23.4 J | reco 0.000 s 0.0 J
+  david_vox9_frame0000 s=1.0 r6 | bpp 0.309 | pts 330,797 -> 330,797 | D1 66.50 -> 66.50 | D2 70.31 -> 70.31 | P2Plane 0.842 -> 0.842 | MS-SSIM proj 0.944 -> 0.944 | enc 0.180 s 8.8 J | dec 0.415 s 23.0 J | reco 0.000 s 0.0 J
+  david_vox9_frame0000 s=1.0 r7 | bpp 0.382 | pts 330,797 -> 330,797 | D1 66.89 -> 66.89 | D2 70.85 -> 70.85 | P2Plane 0.849 -> 0.849 | MS-SSIM proj 0.948 -> 0.948 | enc 0.182 s 8.7 J | dec 0.415 s 23.2 J | reco 0.000 s 0.0 J
+
+######## s = 0.75 | GPU au repos 32.4 W | points traites 184,222 ########
+  david_vox9_frame0000 s=0.75 r1 | bpp 0.018 | pts 184,222 -> 330,797 | D1 53.06 -> 53.44 | D2 57.37 -> 57.77 | P2Plane 0.707 -> 0.745 | MS-SSIM proj 0.582 -> 0.756 | enc 0.157 s 7.7 J | dec 0.278 s 15.2 J | reco 0.215 s 14.6 J | IoU GPU/numpy 1.0000
+  david_vox9_frame0000 s=0.75 r2 | bpp 0.030 | pts 184,222 -> 330,797 | D1 55.63 -> 56.62 | D2 60.73 -> 61.39 | P2Plane 0.722 -> 0.762 | MS-SSIM proj 0.635 -> 0.819 | enc 0.158 s 7.8 J | dec 0.279 s 15.1 J | reco 0.217 s 14.8 J
+  david_vox9_frame0000 s=0.75 r3 | bpp 0.057 | pts 184,222 -> 330,797 | D1 58.56 -> 61.16 | D2 62.64 -> 63.67 | P2Plane 0.741 -> 0.777 | MS-SSIM proj 0.680 -> 0.871 | enc 0.159 s 7.8 J | dec 0.277 s 15.0 J | reco 0.217 s 14.7 J
+  david_vox9_frame0000 s=0.75 r4 | bpp 0.091 | pts 184,222 -> 330,797 | D1 59.22 -> 62.86 | D2 64.14 -> 65.55 | P2Plane 0.753 -> 0.792 | MS-SSIM proj 0.698 -> 0.895 | enc 0.160 s 8.0 J | dec 0.279 s 15.4 J | reco 0.218 s 14.8 J
+  david_vox9_frame0000 s=0.75 r5 | bpp 0.146 | pts 184,222 -> 330,797 | D1 59.52 -> 64.07 | D2 64.59 -> 67.16 | P2Plane 0.764 -> 0.807 | MS-SSIM proj 0.715 -> 0.918 | enc 0.162 s 8.1 J | dec 0.281 s 15.2 J | reco 0.221 s 15.0 J
+  david_vox9_frame0000 s=0.75 r6 | bpp 0.182 | pts 184,222 -> 330,797 | D1 59.60 -> 64.49 | D2 64.72 -> 67.67 | P2Plane 0.768 -> 0.813 | MS-SSIM proj 0.716 -> 0.921 | enc 0.162 s 7.9 J | dec 0.280 s 15.3 J | reco 0.221 s 15.1 J
+  david_vox9_frame0000 s=0.75 r7 | bpp 0.223 | pts 184,222 -> 330,797 | D1 59.66 -> 64.81 | D2 64.80 -> 68.09 | P2Plane 0.771 -> 0.818 | MS-SSIM proj 0.722 -> 0.928 | enc 0.162 s 8.1 J | dec 0.286 s 15.5 J | reco 0.222 s 15.1 J
+
+######## s = 0.5 | GPU au repos 33.0 W | points traites 80,971 ########
+  david_vox9_frame0000 s=0.5 r1 | bpp 0.011 | pts 80,971 -> 330,797 | D1 49.95 -> 50.26 | D2 53.44 -> 53.94 | P2Plane 0.738 -> 0.730 | MS-SSIM proj 0.520 -> 0.683 | enc 0.129 s 5.9 J | dec 0.203 s 8.1 J | reco 0.243 s 16.0 J | IoU GPU/numpy 0.9995
+  david_vox9_frame0000 s=0.5 r2 | bpp 0.016 | pts 80,971 -> 330,797 | D1 52.97 -> 53.82 | D2 56.01 -> 56.93 | P2Plane 0.754 -> 0.747 | MS-SSIM proj 0.576 -> 0.750 | enc 0.129 s 5.8 J | dec 0.206 s 8.4 J | reco 0.243 s 16.1 J
+  david_vox9_frame0000 s=0.5 r3 | bpp 0.028 | pts 80,971 -> 330,797 | D1 54.75 -> 56.56 | D2 58.80 -> 60.31 | P2Plane 0.775 -> 0.765 | MS-SSIM proj 0.632 -> 0.809 | enc 0.130 s 6.1 J | dec 0.203 s 8.7 J | reco 0.246 s 16.1 J
+  david_vox9_frame0000 s=0.5 r4 | bpp 0.044 | pts 80,971 -> 330,797 | D1 56.48 -> 60.01 | D2 60.39 -> 62.49 | P2Plane 0.787 -> 0.775 | MS-SSIM proj 0.654 -> 0.836 | enc 0.129 s 6.1 J | dec 0.208 s 8.6 J | reco 0.245 s 16.2 J
+  david_vox9_frame0000 s=0.5 r5 | bpp 0.069 | pts 80,971 -> 330,797 | D1 56.80 -> 61.58 | D2 61.53 -> 64.14 | P2Plane 0.800 -> 0.786 | MS-SSIM proj 0.672 -> 0.857 | enc 0.130 s 6.4 J | dec 0.207 s 8.9 J | reco 0.250 s 16.5 J
+  david_vox9_frame0000 s=0.5 r6 | bpp 0.086 | pts 80,971 -> 330,797 | D1 56.86 -> 61.99 | D2 61.79 -> 64.58 | P2Plane 0.803 -> 0.790 | MS-SSIM proj 0.675 -> 0.860 | enc 0.131 s 6.6 J | dec 0.206 s 9.0 J | reco 0.252 s 16.5 J
+  david_vox9_frame0000 s=0.5 r7 | bpp 0.105 | pts 80,971 -> 330,797 | D1 56.92 -> 62.58 | D2 62.20 -> 65.32 | P2Plane 0.807 -> 0.795 | MS-SSIM proj 0.683 -> 0.872 | enc 0.131 s 6.3 J | dec 0.207 s 8.7 J | reco 0.251 s 16.6 J
+
+######## s = 0.25 | GPU au repos 33.5 W | points traites 20,255 ########
+  david_vox9_frame0000 s=0.25 r1 | bpp 0.005 | pts 20,255 -> 330,797 | D1 40.28 -> 39.95 | D2 44.53 -> 44.83 | P2Plane 0.678 -> 0.645 | MS-SSIM proj 0.308 -> 0.562 | enc 0.110 s 4.5 J | dec 0.135 s 4.8 J | reco 0.014 s 0.8 J | IoU GPU/numpy 0.9993
+  david_vox9_frame0000 s=0.25 r2 | bpp 0.006 | pts 20,255 -> 330,797 | D1 45.57 -> 45.77 | D2 48.73 -> 50.17 | P2Plane 0.707 -> 0.685 | MS-SSIM proj 0.346 -> 0.627 | enc 0.111 s 4.5 J | dec 0.137 s 4.8 J | reco 0.014 s 0.8 J
+  david_vox9_frame0000 s=0.25 r3 | bpp 0.010 | pts 20,255 -> 330,797 | D1 50.03 -> 51.52 | D2 51.44 -> 53.50 | P2Plane 0.744 -> 0.719 | MS-SSIM proj 0.397 -> 0.707 | enc 0.110 s 4.4 J | dec 0.135 s 4.7 J | reco 0.014 s 0.8 J
+  david_vox9_frame0000 s=0.25 r4 | bpp 0.014 | pts 20,255 -> 330,797 | D1 51.25 -> 54.41 | D2 53.28 -> 56.22 | P2Plane 0.758 -> 0.732 | MS-SSIM proj 0.420 -> 0.746 | enc 0.110 s 4.5 J | dec 0.136 s 4.7 J | reco 0.014 s 0.8 J
+  david_vox9_frame0000 s=0.25 r5 | bpp 0.020 | pts 20,255 -> 330,797 | D1 51.94 -> 55.92 | D2 54.45 -> 58.22 | P2Plane 0.772 -> 0.743 | MS-SSIM proj 0.439 -> 0.770 | enc 0.110 s 4.3 J | dec 0.134 s 4.6 J | reco 0.014 s 0.8 J
+  david_vox9_frame0000 s=0.25 r6 | bpp 0.025 | pts 20,255 -> 330,797 | D1 52.03 -> 56.54 | D2 54.74 -> 58.93 | P2Plane 0.776 -> 0.746 | MS-SSIM proj 0.441 -> 0.784 | enc 0.111 s 4.4 J | dec 0.134 s 4.5 J | reco 0.014 s 0.8 J
+  david_vox9_frame0000 s=0.25 r7 | bpp 0.029 | pts 20,255 -> 330,797 | D1 52.08 -> 57.06 | D2 55.01 -> 59.47 | P2Plane 0.776 -> 0.747 | MS-SSIM proj 0.443 -> 0.786 | enc 0.111 s 4.4 J | dec 0.135 s 4.6 J | reco 0.014 s 0.8 J
+
+================ SCENE phil_vox9_frame0139 : 356,258 points ================
+
+######## s = 1.0 | GPU au repos 31.7 W | points traites 356,258 ########
+  phil_vox9_frame0139 s=1.0 r1 | bpp 0.027 | pts 356,258 -> 356,258 | D1 55.68 -> 55.68 | D2 58.44 -> 58.44 | P2Plane 0.719 -> 0.719 | MS-SSIM proj 0.808 -> 0.808 | enc 0.180 s 8.6 J | dec 0.435 s 24.4 J | reco 0.000 s 0.0 J
+  phil_vox9_frame0139 s=1.0 r2 | bpp 0.048 | pts 356,258 -> 356,258 | D1 59.28 -> 59.28 | D2 63.06 -> 63.06 | P2Plane 0.749 -> 0.749 | MS-SSIM proj 0.865 -> 0.865 | enc 0.184 s 8.8 J | dec 0.443 s 24.8 J | reco 0.000 s 0.0 J
+  phil_vox9_frame0139 s=1.0 r3 | bpp 0.096 | pts 356,258 -> 356,258 | D1 62.94 -> 62.94 | D2 65.80 -> 65.80 | P2Plane 0.776 -> 0.776 | MS-SSIM proj 0.914 -> 0.914 | enc 0.187 s 9.3 J | dec 0.457 s 25.6 J | reco 0.000 s 0.0 J
+  phil_vox9_frame0139 s=1.0 r4 | bpp 0.155 | pts 356,258 -> 356,258 | D1 64.61 -> 64.61 | D2 67.69 -> 67.69 | P2Plane 0.799 -> 0.799 | MS-SSIM proj 0.932 -> 0.932 | enc 0.186 s 9.2 J | dec 0.453 s 26.1 J | reco 0.000 s 0.0 J
+  phil_vox9_frame0139 s=1.0 r5 | bpp 0.251 | pts 356,258 -> 356,258 | D1 65.86 -> 65.86 | D2 69.27 -> 69.27 | P2Plane 0.820 -> 0.820 | MS-SSIM proj 0.947 -> 0.947 | enc 0.190 s 9.2 J | dec 0.459 s 26.0 J | reco 0.000 s 0.0 J
+  phil_vox9_frame0139 s=1.0 r6 | bpp 0.311 | pts 356,258 -> 356,258 | D1 66.32 -> 66.32 | D2 69.81 -> 69.81 | P2Plane 0.827 -> 0.827 | MS-SSIM proj 0.951 -> 0.951 | enc 0.190 s 10.0 J | dec 0.467 s 26.7 J | reco 0.000 s 0.0 J
+  phil_vox9_frame0139 s=1.0 r7 | bpp 0.383 | pts 356,258 -> 356,258 | D1 66.70 -> 66.70 | D2 70.27 -> 70.27 | P2Plane 0.834 -> 0.834 | MS-SSIM proj 0.956 -> 0.956 | enc 0.192 s 10.1 J | dec 0.474 s 27.0 J | reco 0.000 s 0.0 J
+
+######## s = 0.75 | GPU au repos 35.7 W | points traites 198,808 ########
+  phil_vox9_frame0139 s=0.75 r1 | bpp 0.017 | pts 198,808 -> 356,258 | D1 52.70 -> 52.94 | D2 55.81 -> 56.13 | P2Plane 0.658 -> 0.694 | MS-SSIM proj 0.587 -> 0.764 | enc 0.166 s 8.8 J | dec 0.302 s 17.1 J | reco 0.243 s 16.0 J | IoU GPU/numpy 1.0000
+  phil_vox9_frame0139 s=0.75 r2 | bpp 0.029 | pts 198,808 -> 356,258 | D1 55.63 -> 56.40 | D2 59.29 -> 59.80 | P2Plane 0.678 -> 0.720 | MS-SSIM proj 0.642 -> 0.825 | enc 0.168 s 8.9 J | dec 0.309 s 17.5 J | reco 0.245 s 15.9 J
+  phil_vox9_frame0139 s=0.75 r3 | bpp 0.056 | pts 198,808 -> 356,258 | D1 58.35 -> 60.59 | D2 62.06 -> 62.90 | P2Plane 0.711 -> 0.748 | MS-SSIM proj 0.684 -> 0.874 | enc 0.168 s 9.1 J | dec 0.310 s 17.1 J | reco 0.245 s 16.0 J
+  phil_vox9_frame0139 s=0.75 r4 | bpp 0.091 | pts 198,808 -> 356,258 | D1 59.07 -> 62.32 | D2 63.78 -> 65.03 | P2Plane 0.731 -> 0.770 | MS-SSIM proj 0.701 -> 0.897 | enc 0.168 s 9.0 J | dec 0.307 s 17.3 J | reco 0.247 s 16.5 J
+  phil_vox9_frame0139 s=0.75 r5 | bpp 0.145 | pts 198,808 -> 356,258 | D1 59.47 -> 63.69 | D2 64.57 -> 66.50 | P2Plane 0.746 -> 0.786 | MS-SSIM proj 0.713 -> 0.911 | enc 0.169 s 9.0 J | dec 0.309 s 17.5 J | reco 0.247 s 16.4 J
+  phil_vox9_frame0139 s=0.75 r6 | bpp 0.180 | pts 198,808 -> 356,258 | D1 59.51 -> 63.95 | D2 64.67 -> 66.96 | P2Plane 0.749 -> 0.792 | MS-SSIM proj 0.714 -> 0.916 | enc 0.169 s 9.1 J | dec 0.305 s 17.1 J | reco 0.248 s 16.3 J
+  phil_vox9_frame0139 s=0.75 r7 | bpp 0.220 | pts 198,808 -> 356,258 | D1 59.57 -> 64.26 | D2 64.75 -> 67.36 | P2Plane 0.752 -> 0.798 | MS-SSIM proj 0.715 -> 0.918 | enc 0.171 s 9.3 J | dec 0.309 s 17.4 J | reco 0.249 s 16.5 J
+
+######## s = 0.5 | GPU au repos 35.0 W | points traites 87,243 ########
+  phil_vox9_frame0139 s=0.5 r1 | bpp 0.010 | pts 87,243 -> 356,258 | D1 49.46 -> 49.47 | D2 51.92 -> 52.26 | P2Plane 0.667 -> 0.656 | MS-SSIM proj 0.534 -> 0.700 | enc 0.135 s 7.1 J | dec 0.217 s 9.7 J | reco 0.272 s 17.6 J | IoU GPU/numpy 0.9995
+  phil_vox9_frame0139 s=0.5 r2 | bpp 0.015 | pts 87,243 -> 356,258 | D1 52.40 -> 52.89 | D2 55.12 -> 55.80 | P2Plane 0.695 -> 0.682 | MS-SSIM proj 0.592 -> 0.767 | enc 0.134 s 6.7 J | dec 0.213 s 9.6 J | reco 0.269 s 17.4 J
+  phil_vox9_frame0139 s=0.5 r3 | bpp 0.029 | pts 87,243 -> 356,258 | D1 55.21 -> 56.90 | D2 57.93 -> 59.05 | P2Plane 0.732 -> 0.719 | MS-SSIM proj 0.635 -> 0.821 | enc 0.133 s 6.8 J | dec 0.213 s 9.6 J | reco 0.270 s 17.5 J
+  phil_vox9_frame0139 s=0.5 r4 | bpp 0.044 | pts 87,243 -> 356,258 | D1 56.15 -> 59.09 | D2 59.75 -> 61.33 | P2Plane 0.755 -> 0.739 | MS-SSIM proj 0.659 -> 0.850 | enc 0.135 s 6.9 J | dec 0.212 s 9.5 J | reco 0.271 s 17.6 J
+  phil_vox9_frame0139 s=0.5 r5 | bpp 0.069 | pts 87,243 -> 356,258 | D1 56.67 -> 60.95 | D2 61.16 -> 63.32 | P2Plane 0.774 -> 0.758 | MS-SSIM proj 0.674 -> 0.862 | enc 0.134 s 6.8 J | dec 0.211 s 9.5 J | reco 0.272 s 17.7 J
+  phil_vox9_frame0139 s=0.5 r6 | bpp 0.084 | pts 87,243 -> 356,258 | D1 56.67 -> 61.16 | D2 61.52 -> 63.84 | P2Plane 0.778 -> 0.763 | MS-SSIM proj 0.681 -> 0.873 | enc 0.134 s 6.9 J | dec 0.211 s 9.4 J | reco 0.273 s 17.8 J
+  phil_vox9_frame0139 s=0.5 r7 | bpp 0.102 | pts 87,243 -> 356,258 | D1 56.83 -> 61.82 | D2 61.84 -> 64.37 | P2Plane 0.781 -> 0.768 | MS-SSIM proj 0.687 -> 0.878 | enc 0.132 s 6.8 J | dec 0.212 s 9.5 J | reco 0.274 s 17.5 J
+
+######## s = 0.25 | GPU au repos 35.2 W | points traites 21,808 ########
+  phil_vox9_frame0139 s=0.25 r1 | bpp 0.004 | pts 21,808 -> 356,258 | D1 42.30 -> 41.96 | D2 44.67 -> 45.11 | P2Plane 0.601 -> 0.559 | MS-SSIM proj 0.302 -> 0.556 | enc 0.111 s 5.1 J | dec 0.138 s 5.4 J | reco 0.014 s 0.9 J | IoU GPU/numpy 0.9997
+  phil_vox9_frame0139 s=0.25 r2 | bpp 0.006 | pts 21,808 -> 356,258 | D1 45.67 -> 45.52 | D2 48.07 -> 49.01 | P2Plane 0.638 -> 0.611 | MS-SSIM proj 0.347 -> 0.639 | enc 0.109 s 5.1 J | dec 0.138 s 5.2 J | reco 0.014 s 0.9 J
+  phil_vox9_frame0139 s=0.25 r3 | bpp 0.009 | pts 21,808 -> 356,258 | D1 49.52 -> 50.43 | D2 50.68 -> 52.19 | P2Plane 0.679 -> 0.642 | MS-SSIM proj 0.389 -> 0.704 | enc 0.110 s 5.0 J | dec 0.137 s 5.3 J | reco 0.014 s 0.9 J
+  phil_vox9_frame0139 s=0.25 r4 | bpp 0.014 | pts 21,808 -> 356,258 | D1 51.00 -> 53.54 | D2 52.62 -> 54.96 | P2Plane 0.705 -> 0.670 | MS-SSIM proj 0.419 -> 0.756 | enc 0.111 s 5.2 J | dec 0.138 s 5.3 J | reco 0.014 s 0.9 J
+  phil_vox9_frame0139 s=0.25 r5 | bpp 0.020 | pts 21,808 -> 356,258 | D1 51.77 -> 55.23 | D2 53.82 -> 56.68 | P2Plane 0.719 -> 0.684 | MS-SSIM proj 0.444 -> 0.788 | enc 0.111 s 5.1 J | dec 0.138 s 5.3 J | reco 0.014 s 0.9 J
+  phil_vox9_frame0139 s=0.25 r6 | bpp 0.024 | pts 21,808 -> 356,258 | D1 51.87 -> 56.18 | D2 54.30 -> 57.69 | P2Plane 0.727 -> 0.690 | MS-SSIM proj 0.449 -> 0.801 | enc 0.113 s 5.1 J | dec 0.138 s 5.3 J | reco 0.015 s 0.9 J
+  phil_vox9_frame0139 s=0.25 r7 | bpp 0.029 | pts 21,808 -> 356,258 | D1 51.95 -> 56.61 | D2 54.57 -> 58.18 | P2Plane 0.732 -> 0.696 | MS-SSIM proj 0.453 -> 0.808 | enc 0.110 s 5.0 J | dec 0.137 s 5.4 J | reco 0.014 s 0.9 J
+
+================ SCENE sarah_vox9_frame0023 : 299,363 points ================
+
+######## s = 1.0 | GPU au repos 35.4 W | points traites 299,363 ########
+  sarah_vox9_frame0023 s=1.0 r1 | bpp 0.028 | pts 299,363 -> 299,363 | D1 57.13 -> 57.13 | D2 60.03 -> 60.03 | P2Plane 0.764 -> 0.764 | MS-SSIM proj 0.811 -> 0.811 | enc 0.169 s 8.5 J | dec 0.405 s 23.6 J | reco 0.000 s 0.0 J
+  sarah_vox9_frame0023 s=1.0 r2 | bpp 0.050 | pts 299,363 -> 299,363 | D1 60.68 -> 60.68 | D2 63.94 -> 63.94 | P2Plane 0.781 -> 0.781 | MS-SSIM proj 0.864 -> 0.864 | enc 0.170 s 8.7 J | dec 0.398 s 23.3 J | reco 0.000 s 0.0 J
+  sarah_vox9_frame0023 s=1.0 r3 | bpp 0.093 | pts 299,363 -> 299,363 | D1 63.47 -> 63.47 | D2 66.23 -> 66.23 | P2Plane 0.797 -> 0.797 | MS-SSIM proj 0.903 -> 0.903 | enc 0.172 s 8.8 J | dec 0.397 s 22.9 J | reco 0.000 s 0.0 J
+  sarah_vox9_frame0023 s=1.0 r4 | bpp 0.153 | pts 299,363 -> 299,363 | D1 64.97 -> 64.97 | D2 68.18 -> 68.18 | P2Plane 0.815 -> 0.815 | MS-SSIM proj 0.925 -> 0.925 | enc 0.172 s 9.0 J | dec 0.407 s 23.6 J | reco 0.000 s 0.0 J
+  sarah_vox9_frame0023 s=1.0 r5 | bpp 0.247 | pts 299,363 -> 299,363 | D1 66.33 -> 66.33 | D2 69.73 -> 69.73 | P2Plane 0.833 -> 0.833 | MS-SSIM proj 0.936 -> 0.936 | enc 0.176 s 8.8 J | dec 0.401 s 23.0 J | reco 0.000 s 0.0 J
+  sarah_vox9_frame0023 s=1.0 r6 | bpp 0.311 | pts 299,363 -> 299,363 | D1 66.60 -> 66.60 | D2 70.28 -> 70.28 | P2Plane 0.839 -> 0.839 | MS-SSIM proj 0.942 -> 0.942 | enc 0.176 s 9.2 J | dec 0.409 s 23.4 J | reco 0.000 s 0.0 J
+  sarah_vox9_frame0023 s=1.0 r7 | bpp 0.384 | pts 299,363 -> 299,363 | D1 66.96 -> 66.96 | D2 70.78 -> 70.78 | P2Plane 0.845 -> 0.845 | MS-SSIM proj 0.944 -> 0.944 | enc 0.177 s 9.2 J | dec 0.402 s 22.8 J | reco 0.000 s 0.0 J
+
+######## s = 0.75 | GPU au repos 36.0 W | points traites 167,154 ########
+  sarah_vox9_frame0023 s=0.75 r1 | bpp 0.019 | pts 167,154 -> 299,363 | D1 54.32 -> 54.77 | D2 57.27 -> 57.64 | P2Plane 0.708 -> 0.747 | MS-SSIM proj 0.598 -> 0.770 | enc 0.155 s 8.4 J | dec 0.272 s 15.0 J | reco 0.204 s 13.5 J | IoU GPU/numpy 1.0000
+  sarah_vox9_frame0023 s=0.75 r2 | bpp 0.031 | pts 167,154 -> 299,363 | D1 56.88 -> 58.24 | D2 60.44 -> 61.10 | P2Plane 0.723 -> 0.761 | MS-SSIM proj 0.644 -> 0.828 | enc 0.155 s 8.2 J | dec 0.269 s 14.5 J | reco 0.202 s 13.3 J
+  sarah_vox9_frame0023 s=0.75 r3 | bpp 0.057 | pts 167,154 -> 299,363 | D1 58.67 -> 61.34 | D2 62.62 -> 63.61 | P2Plane 0.742 -> 0.778 | MS-SSIM proj 0.677 -> 0.869 | enc 0.156 s 8.3 J | dec 0.271 s 15.1 J | reco 0.203 s 13.3 J
+  sarah_vox9_frame0023 s=0.75 r4 | bpp 0.092 | pts 167,154 -> 299,363 | D1 59.27 -> 62.96 | D2 64.27 -> 65.69 | P2Plane 0.756 -> 0.793 | MS-SSIM proj 0.696 -> 0.896 | enc 0.155 s 8.2 J | dec 0.269 s 14.6 J | reco 0.204 s 13.4 J
+  sarah_vox9_frame0023 s=0.75 r5 | bpp 0.146 | pts 167,154 -> 299,363 | D1 59.55 -> 64.07 | D2 64.66 -> 67.07 | P2Plane 0.765 -> 0.806 | MS-SSIM proj 0.707 -> 0.912 | enc 0.157 s 8.5 J | dec 0.269 s 14.8 J | reco 0.205 s 13.6 J
+  sarah_vox9_frame0023 s=0.75 r6 | bpp 0.181 | pts 167,154 -> 299,363 | D1 59.62 -> 64.46 | D2 64.74 -> 67.52 | P2Plane 0.769 -> 0.811 | MS-SSIM proj 0.709 -> 0.913 | enc 0.160 s 8.5 J | dec 0.270 s 14.7 J | reco 0.206 s 13.7 J
+  sarah_vox9_frame0023 s=0.75 r7 | bpp 0.223 | pts 167,154 -> 299,363 | D1 59.71 -> 64.89 | D2 64.81 -> 67.94 | P2Plane 0.771 -> 0.816 | MS-SSIM proj 0.714 -> 0.922 | enc 0.158 s 8.4 J | dec 0.273 s 14.9 J | reco 0.206 s 13.6 J
+
+######## s = 0.5 | GPU au repos 35.0 W | points traites 73,280 ########
+  sarah_vox9_frame0023 s=0.5 r1 | bpp 0.011 | pts 73,280 -> 299,363 | D1 50.52 -> 50.77 | D2 52.37 -> 52.71 | P2Plane 0.732 -> 0.720 | MS-SSIM proj 0.537 -> 0.702 | enc 0.126 s 6.3 J | dec 0.202 s 8.8 J | reco 0.231 s 14.9 J | IoU GPU/numpy 0.9996
+  sarah_vox9_frame0023 s=0.5 r2 | bpp 0.016 | pts 73,280 -> 299,363 | D1 53.63 -> 54.63 | D2 56.07 -> 57.03 | P2Plane 0.748 -> 0.736 | MS-SSIM proj 0.600 -> 0.772 | enc 0.126 s 6.4 J | dec 0.201 s 8.8 J | reco 0.229 s 14.9 J
+  sarah_vox9_frame0023 s=0.5 r3 | bpp 0.028 | pts 73,280 -> 299,363 | D1 55.73 -> 57.99 | D2 58.44 -> 59.78 | P2Plane 0.769 -> 0.756 | MS-SSIM proj 0.645 -> 0.820 | enc 0.125 s 6.3 J | dec 0.199 s 8.9 J | reco 0.229 s 14.8 J
+  sarah_vox9_frame0023 s=0.5 r4 | bpp 0.044 | pts 73,280 -> 299,363 | D1 56.50 -> 60.05 | D2 60.33 -> 62.29 | P2Plane 0.788 -> 0.774 | MS-SSIM proj 0.671 -> 0.850 | enc 0.125 s 6.3 J | dec 0.200 s 8.7 J | reco 0.231 s 15.0 J
+  sarah_vox9_frame0023 s=0.5 r5 | bpp 0.069 | pts 73,280 -> 299,363 | D1 56.79 -> 61.66 | D2 61.59 -> 64.16 | P2Plane 0.800 -> 0.786 | MS-SSIM proj 0.688 -> 0.871 | enc 0.126 s 6.4 J | dec 0.201 s 8.6 J | reco 0.232 s 14.7 J
+  sarah_vox9_frame0023 s=0.5 r6 | bpp 0.085 | pts 73,280 -> 299,363 | D1 56.87 -> 62.16 | D2 61.88 -> 64.73 | P2Plane 0.803 -> 0.789 | MS-SSIM proj 0.689 -> 0.876 | enc 0.126 s 6.5 J | dec 0.201 s 8.8 J | reco 0.232 s 14.9 J
+  sarah_vox9_frame0023 s=0.5 r7 | bpp 0.104 | pts 73,280 -> 299,363 | D1 56.91 -> 62.55 | D2 62.20 -> 65.20 | P2Plane 0.806 -> 0.793 | MS-SSIM proj 0.689 -> 0.879 | enc 0.126 s 6.3 J | dec 0.201 s 8.8 J | reco 0.233 s 14.9 J
+
+######## s = 0.25 | GPU au repos 35.4 W | points traites 18,288 ########
+  sarah_vox9_frame0023 s=0.25 r1 | bpp 0.005 | pts 18,288 -> 299,363 | D1 41.85 -> 41.36 | D2 43.36 -> 43.56 | P2Plane 0.631 -> 0.599 | MS-SSIM proj 0.298 -> 0.535 | enc 0.111 s 5.1 J | dec 0.134 s 5.1 J | reco 0.013 s 0.8 J | IoU GPU/numpy 0.9995
+  sarah_vox9_frame0023 s=0.25 r2 | bpp 0.007 | pts 18,288 -> 299,363 | D1 45.57 -> 45.55 | D2 47.32 -> 48.03 | P2Plane 0.694 -> 0.664 | MS-SSIM proj 0.349 -> 0.627 | enc 0.108 s 5.0 J | dec 0.133 s 5.0 J | reco 0.013 s 0.8 J
+  sarah_vox9_frame0023 s=0.25 r3 | bpp 0.011 | pts 18,288 -> 299,363 | D1 50.10 -> 51.32 | D2 51.50 -> 53.10 | P2Plane 0.741 -> 0.715 | MS-SSIM proj 0.405 -> 0.723 | enc 0.109 s 5.1 J | dec 0.133 s 5.0 J | reco 0.013 s 0.8 J
+  sarah_vox9_frame0023 s=0.25 r4 | bpp 0.015 | pts 18,288 -> 299,363 | D1 51.49 -> 54.33 | D2 53.38 -> 56.13 | P2Plane 0.760 -> 0.731 | MS-SSIM proj 0.423 -> 0.756 | enc 0.108 s 5.0 J | dec 0.132 s 5.0 J | reco 0.013 s 0.8 J
+  sarah_vox9_frame0023 s=0.25 r5 | bpp 0.022 | pts 18,288 -> 299,363 | D1 52.04 -> 56.62 | D2 54.67 -> 58.60 | P2Plane 0.775 -> 0.742 | MS-SSIM proj 0.445 -> 0.790 | enc 0.108 s 5.0 J | dec 0.134 s 5.1 J | reco 0.013 s 0.8 J
+  sarah_vox9_frame0023 s=0.25 r6 | bpp 0.026 | pts 18,288 -> 299,363 | D1 52.12 -> 57.17 | D2 55.02 -> 59.31 | P2Plane 0.779 -> 0.748 | MS-SSIM proj 0.448 -> 0.799 | enc 0.108 s 5.0 J | dec 0.132 s 5.1 J | reco 0.014 s 0.8 J
+  sarah_vox9_frame0023 s=0.25 r7 | bpp 0.031 | pts 18,288 -> 299,363 | D1 52.15 -> 57.70 | D2 55.27 -> 59.79 | P2Plane 0.781 -> 0.749 | MS-SSIM proj 0.453 -> 0.806 | enc 0.108 s 5.0 J | dec 0.135 s 5.2 J | reco 0.013 s 0.8 J
+
+TERMINE : /kaggle/working/reconstruction_mvub/reco_quality.csv /kaggle/working/reconstruction_mvub/reco_raw.csv
+

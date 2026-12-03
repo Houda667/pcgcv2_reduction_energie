@@ -1,0 +1,15 @@
+scene,role,rate,side,n_points,reps,time_s_mean,time_s_ci95,E_carte_GPU_J,IC95_J,J_par_Mpoint
+redandblack,reglage,r1,dec,757691,7,0.9226,0.0152,53.2881,2.5,70.3297
+redandblack,reglage,r2,dec,757691,7,0.9304,0.0092,54.6003,0.9734,72.0614
+redandblack,reglage,r3,dec,757691,7,0.925,0.0106,54.4916,1.5004,71.918
+redandblack,reglage,r4,dec,757691,7,0.922,0.0107,54.2403,0.6308,71.5864
+redandblack,reglage,r5,dec,757691,7,0.9337,0.0103,54.5936,0.63,72.0526
+redandblack,reglage,r6,dec,757691,7,0.9371,0.0088,54.749,0.8965,72.2577
+redandblack,reglage,r7,dec,757691,7,0.9481,0.0121,55.5563,1.622,73.3232
+redandblack,reglage,r1,enc,757691,7,0.3471,0.0065,18.1616,1.0338,23.9697
+redandblack,reglage,r2,enc,757691,7,0.3524,0.0095,18.8821,0.5436,24.9206
+redandblack,reglage,r3,enc,757691,7,0.3542,0.0043,18.6615,0.2413,24.6294
+redandblack,reglage,r4,enc,757691,7,0.3611,0.0102,17.8729,1.1069,23.5886
+redandblack,reglage,r5,enc,757691,7,0.3611,0.0072,18.7946,0.8891,24.8051
+redandblack,reglage,r6,enc,757691,7,0.3696,0.0087,19.2363,0.2364,25.388
+redandblack,reglage,r7,enc,757691,7,0.3727,0.0048,19.5004,0.2314,25.7366

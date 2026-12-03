@@ -1,0 +1,84 @@
+Using /root/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /root/.cache/torch_extensions/py38_cu116/torchac_backend/build.ninja...
+Building extension module torchac_backend...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module torchac_backend...
+{
+ "gpu": "Tesla T4",
+ "driver": "580.178.04",
+ "power_limit_w": 70.0,
+ "torch": "1.13.1+cu116",
+ "me": "0.5.4",
+ "python": "3.8.20",
+ "has_energy_counter": true,
+ "has_rapl": false,
+ "cpu_w_assumed": NaN,
+ "scales": [
+  1.0,
+  0.75,
+  0.5,
+  0.25
+ ],
+ "rates": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7"
+ ],
+ "scenes": [
+  "basketball_player_vox11_00000200"
+ ],
+ "n_repeat": 7,
+ "window_s": 2.0,
+ "cooldown_s": 20.0,
+ "date": "2026-12-01 17:09:14"
+}
+
+================ SCENE basketball_player_vox11_00000200 : 2,925,514 points ================
+
+######## scaling_factor = 1.0 : pause de 20 s (refroidissement) ########
+puissance GPU au repos : 27.5 W | points apres reduction : 2,925,514 (100.0 %)
+  basketball_player_vox11_00000200 s=1.0 r1 | bpp=0.020 D1=70.02 dB D2=72.52 dB P2Plane=0.8826 SSIMproj=0.8874 MS-SSIMproj=0.9117 | enc 0.939 s / 44.53 J | dec 3.283 s / 183.69 J
+  basketball_player_vox11_00000200 s=1.0 r2 | bpp=0.042 D1=75.80 dB D2=78.84 dB P2Plane=0.9065 SSIMproj=0.9551 MS-SSIMproj=0.9670 | enc 0.974 s / 48.83 J | dec 3.451 s / 200.26 J
+  basketball_player_vox11_00000200 s=1.0 r3 | bpp=0.077 D1=77.83 dB D2=81.05 dB P2Plane=0.9158 SSIMproj=0.9796 MS-SSIMproj=0.9834 | enc 0.999 s / 51.77 J | dec 3.575 s / 207.29 J
+  basketball_player_vox11_00000200 s=1.0 r4 | bpp=0.132 D1=79.57 dB D2=83.19 dB P2Plane=0.9261 SSIMproj=0.9866 MS-SSIMproj=0.9902 | enc 1.008 s / 51.10 J | dec 3.583 s / 209.12 J
+  basketball_player_vox11_00000200 s=1.0 r5 | bpp=0.220 D1=81.16 dB D2=85.14 dB P2Plane=0.9364 SSIMproj=0.9907 MS-SSIMproj=0.9938 | enc 1.037 s / 53.80 J | dec 3.631 s / 212.04 J
+  basketball_player_vox11_00000200 s=1.0 r6 | bpp=0.289 D1=81.95 dB D2=86.04 dB P2Plane=0.9414 SSIMproj=0.9919 MS-SSIMproj=0.9950 | enc 1.052 s / 54.66 J | dec 3.645 s / 210.90 J
+  basketball_player_vox11_00000200 s=1.0 r7 | bpp=0.375 D1=82.76 dB D2=86.98 dB P2Plane=0.9458 SSIMproj=0.9934 MS-SSIMproj=0.9962 | enc 1.084 s / 55.60 J | dec 3.664 s / 212.20 J
+
+######## scaling_factor = 0.75 : pause de 20 s (refroidissement) ########
+puissance GPU au repos : 31.4 W | points apres reduction : 1,717,924 (58.7 %)
+  basketball_player_vox11_00000200 s=0.75 r1 | bpp=0.012 D1=66.93 dB D2=69.04 dB P2Plane=0.8332 SSIMproj=0.0309 MS-SSIMproj=0.6845 | enc 0.685 s / 36.24 J | dec 2.046 s / 119.37 J
+  basketball_player_vox11_00000200 s=0.75 r2 | bpp=0.025 D1=70.62 dB D2=74.41 dB P2Plane=0.8566 SSIMproj=0.0331 MS-SSIMproj=0.7284 | enc 0.688 s / 37.01 J | dec 2.053 s / 120.06 J
+  basketball_player_vox11_00000200 s=0.75 r3 | bpp=0.046 D1=71.44 dB D2=75.98 dB P2Plane=0.8662 SSIMproj=0.0342 MS-SSIMproj=0.7396 | enc 0.695 s / 36.65 J | dec 2.036 s / 119.10 J
+  basketball_player_vox11_00000200 s=0.75 r4 | bpp=0.079 D1=71.79 dB D2=76.65 dB P2Plane=0.8728 SSIMproj=0.0348 MS-SSIMproj=0.7432 | enc 0.706 s / 37.67 J | dec 2.044 s / 119.71 J
+  basketball_player_vox11_00000200 s=0.75 r5 | bpp=0.133 D1=71.97 dB D2=76.94 dB P2Plane=0.8779 SSIMproj=0.0350 MS-SSIMproj=0.7470 | enc 0.712 s / 37.94 J | dec 2.080 s / 120.88 J
+  basketball_player_vox11_00000200 s=0.75 r6 | bpp=0.173 D1=72.01 dB D2=77.01 dB P2Plane=0.8794 SSIMproj=0.0351 MS-SSIMproj=0.7476 | enc 0.730 s / 38.58 J | dec 2.110 s / 122.21 J
+  basketball_player_vox11_00000200 s=0.75 r7 | bpp=0.221 D1=72.05 dB D2=77.07 dB P2Plane=0.8804 SSIMproj=0.0351 MS-SSIMproj=0.7481 | enc 0.749 s / 38.94 J | dec 2.115 s / 123.46 J
+
+######## scaling_factor = 0.5 : pause de 20 s (refroidissement) ########
+puissance GPU au repos : 31.5 W | points apres reduction : 795,503 (27.2 %)
+  basketball_player_vox11_00000200 s=0.5 r1 | bpp=0.006 D1=63.13 dB D2=64.74 dB P2Plane=0.8463 SSIMproj=0.0310 MS-SSIMproj=0.6619 | enc 0.375 s / 19.55 J | dec 0.959 s / 56.23 J
+  basketball_player_vox11_00000200 s=0.5 r2 | bpp=0.012 D1=67.27 dB D2=69.35 dB P2Plane=0.8737 SSIMproj=0.0304 MS-SSIMproj=0.7095 | enc 0.375 s / 19.69 J | dec 0.962 s / 55.73 J
+  basketball_player_vox11_00000200 s=0.5 r3 | bpp=0.022 D1=68.46 dB D2=71.46 dB P2Plane=0.8885 SSIMproj=0.0308 MS-SSIMproj=0.7232 | enc 0.378 s / 19.72 J | dec 0.966 s / 56.68 J
+  basketball_player_vox11_00000200 s=0.5 r4 | bpp=0.037 D1=69.03 dB D2=73.46 dB P2Plane=0.9002 SSIMproj=0.0313 MS-SSIMproj=0.7327 | enc 0.377 s / 19.74 J | dec 0.963 s / 56.56 J
+  basketball_player_vox11_00000200 s=0.5 r5 | bpp=0.061 D1=69.17 dB D2=74.49 dB P2Plane=0.9070 SSIMproj=0.0312 MS-SSIMproj=0.7359 | enc 0.383 s / 19.66 J | dec 0.959 s / 55.61 J
+  basketball_player_vox11_00000200 s=0.5 r6 | bpp=0.079 D1=69.20 dB D2=74.61 dB P2Plane=0.9090 SSIMproj=0.0312 MS-SSIMproj=0.7361 | enc 0.386 s / 20.30 J | dec 0.970 s / 55.91 J
+  basketball_player_vox11_00000200 s=0.5 r7 | bpp=0.101 D1=69.21 dB D2=74.63 dB P2Plane=0.9102 SSIMproj=0.0311 MS-SSIMproj=0.7371 | enc 0.391 s / 20.41 J | dec 0.969 s / 55.66 J
+
+######## scaling_factor = 0.25 : pause de 20 s (refroidissement) ########
+puissance GPU au repos : 31.5 W | points apres reduction : 206,847 (7.1 %)
+  basketball_player_vox11_00000200 s=0.25 r1 | bpp=0.002 D1=56.08 dB D2=57.20 dB P2Plane=0.7838 SSIMproj=0.0642 MS-SSIMproj=0.4167 | enc 0.182 s / 8.80 J | dec 0.317 s / 17.10 J
+  basketball_player_vox11_00000200 s=0.25 r2 | bpp=0.004 D1=60.58 dB D2=61.64 dB P2Plane=0.8280 SSIMproj=0.0574 MS-SSIMproj=0.4607 | enc 0.183 s / 8.58 J | dec 0.320 s / 17.28 J
+  basketball_player_vox11_00000200 s=0.25 r3 | bpp=0.006 D1=63.33 dB D2=64.08 dB P2Plane=0.8507 SSIMproj=0.0560 MS-SSIMproj=0.4815 | enc 0.184 s / 8.80 J | dec 0.324 s / 17.08 J
+  basketball_player_vox11_00000200 s=0.25 r4 | bpp=0.010 D1=64.05 dB D2=65.91 dB P2Plane=0.8693 SSIMproj=0.0561 MS-SSIMproj=0.4907 | enc 0.189 s / 9.25 J | dec 0.328 s / 17.53 J
+  basketball_player_vox11_00000200 s=0.25 r5 | bpp=0.017 D1=64.33 dB D2=67.06 dB P2Plane=0.8831 SSIMproj=0.0558 MS-SSIMproj=0.4949 | enc 0.187 s / 9.09 J | dec 0.325 s / 17.34 J
+  basketball_player_vox11_00000200 s=0.25 r6 | bpp=0.021 D1=64.36 dB D2=67.35 dB P2Plane=0.8869 SSIMproj=0.0558 MS-SSIMproj=0.4974 | enc 0.186 s / 9.11 J | dec 0.324 s / 17.44 J
+  basketball_player_vox11_00000200 s=0.25 r7 | bpp=0.027 D1=64.40 dB D2=67.65 dB P2Plane=0.8900 SSIMproj=0.0557 MS-SSIMproj=0.4986 | enc 0.187 s / 9.23 J | dec 0.325 s / 17.14 J
+
+TERMINE. Fichiers : /kaggle/working/scaling_owlii/scaling_raw.csv /kaggle/working/scaling_owlii/scaling_quality.csv
+

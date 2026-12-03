@@ -1,0 +1,5 @@
+identique    {'p2plane': 1.0, 'p2plane_ref2dec': 1.0, 'p2plane_dec2ref': 1.0, 'ssim_proj': 1.0, 'ms_ssim_proj': 1.0}
+s = 0.75 avant {'p2plane': 0.8791, 'p2plane_ref2dec': 0.8791, 'p2plane_dec2ref': 0.8814, 'ssim_proj': 0.0356, 'ms_ssim_proj': 0.7516}
+s = 0.5 avant {'p2plane': 0.8836, 'p2plane_ref2dec': 0.8836, 'p2plane_dec2ref': 0.8918, 'ssim_proj': 0.0308, 'ms_ssim_proj': 0.7388}
+s = 0.25 avant {'p2plane': 0.8953, 'p2plane_ref2dec': 0.8953, 'p2plane_dec2ref': 0.9027, 'ssim_proj': 0.0555, 'ms_ssim_proj': 0.5026}
+

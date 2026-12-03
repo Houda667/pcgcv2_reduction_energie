@@ -1,0 +1,91 @@
+Using /root/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /root/.cache/torch_extensions/py38_cu116/torchac_backend/build.ninja...
+Building extension module torchac_backend...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module torchac_backend...
+Loading Time:	 6.0009 s
+output filename:	 ./output/redandblack_vox10_1550
+========== 1 ==========
+load checkpoint from 	 ./ckpts/r1_0.025bpp.pth
+Enc Time:	 1.248 s
+Dec Time:	 0.861 s
+bits:	 20120 
+bpps:	 0.026
+Write PC Time:	 3.073 s
+PC Error Metric Time:	 27.866 s
+D1 PSNR:	 61.3325
+Wrile results to: 	 /kaggle/working/results/redandblack_vox10_1550.csv
+========== 2 ==========
+load checkpoint from 	 ./ckpts/r2_0.05bpp.pth
+Enc Time:	 0.343 s
+Dec Time:	 0.856 s
+bits:	 38152 
+bpps:	 0.05
+Write PC Time:	 3.044 s
+PC Error Metric Time:	 26.727 s
+D1 PSNR:	 65.7942
+test.py:94: FutureWarning: The frame.append method is deprecated and will be removed from pandas in a future version. Use pandas.concat instead.
+  all_results = all_results.append(results, ignore_index=True)
+Wrile results to: 	 /kaggle/working/results/redandblack_vox10_1550.csv
+========== 3 ==========
+load checkpoint from 	 ./ckpts/r3_0.10bpp.pth
+Enc Time:	 0.354 s
+Dec Time:	 0.877 s
+bits:	 72304 
+bpps:	 0.095
+Write PC Time:	 3.282 s
+PC Error Metric Time:	 26.479 s
+D1 PSNR:	 68.9947
+test.py:94: FutureWarning: The frame.append method is deprecated and will be removed from pandas in a future version. Use pandas.concat instead.
+  all_results = all_results.append(results, ignore_index=True)
+Wrile results to: 	 /kaggle/working/results/redandblack_vox10_1550.csv
+========== 4 ==========
+load checkpoint from 	 ./ckpts/r4_0.15bpp.pth
+Enc Time:	 0.352 s
+Dec Time:	 0.887 s
+bits:	 119576 
+bpps:	 0.157
+Write PC Time:	 3.166 s
+PC Error Metric Time:	 25.567 s
+D1 PSNR:	 70.9754
+test.py:94: FutureWarning: The frame.append method is deprecated and will be removed from pandas in a future version. Use pandas.concat instead.
+  all_results = all_results.append(results, ignore_index=True)
+Wrile results to: 	 /kaggle/working/results/redandblack_vox10_1550.csv
+========== 5 ==========
+load checkpoint from 	 ./ckpts/r5_0.25bpp.pth
+Enc Time:	 0.366 s
+Dec Time:	 0.874 s
+bits:	 193656 
+bpps:	 0.255
+Write PC Time:	 3.089 s
+PC Error Metric Time:	 25.408 s
+D1 PSNR:	 72.8615
+test.py:94: FutureWarning: The frame.append method is deprecated and will be removed from pandas in a future version. Use pandas.concat instead.
+  all_results = all_results.append(results, ignore_index=True)
+Wrile results to: 	 /kaggle/working/results/redandblack_vox10_1550.csv
+========== 6 ==========
+load checkpoint from 	 ./ckpts/r6_0.3bpp.pth
+Enc Time:	 0.356 s
+Dec Time:	 0.9 s
+bits:	 246296 
+bpps:	 0.325
+Write PC Time:	 3.094 s
+PC Error Metric Time:	 25.288 s
+D1 PSNR:	 73.5447
+test.py:94: FutureWarning: The frame.append method is deprecated and will be removed from pandas in a future version. Use pandas.concat instead.
+  all_results = all_results.append(results, ignore_index=True)
+Wrile results to: 	 /kaggle/working/results/redandblack_vox10_1550.csv
+========== 7 ==========
+load checkpoint from 	 ./ckpts/r7_0.4bpp.pth
+Enc Time:	 0.361 s
+Dec Time:	 0.872 s
+bits:	 310640 
+bpps:	 0.409
+Write PC Time:	 3.06 s
+PC Error Metric Time:	 25.354 s
+D1 PSNR:	 74.2514
+test.py:94: FutureWarning: The frame.append method is deprecated and will be removed from pandas in a future version. Use pandas.concat instead.
+  all_results = all_results.append(results, ignore_index=True)
+Wrile results to: 	 /kaggle/working/results/redandblack_vox10_1550.csv
+

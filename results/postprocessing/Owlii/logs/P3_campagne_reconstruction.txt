@@ -1,0 +1,98 @@
+Using /root/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /root/.cache/torch_extensions/py38_cu116/torchac_backend/build.ninja...
+Building extension module torchac_backend...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module torchac_backend...
+{
+ "gpu": "Tesla T4",
+ "driver": "580.178.04",
+ "power_limit_w": 70.0,
+ "torch": "1.13.1+cu116",
+ "me": "0.5.4",
+ "python": "3.8.20",
+ "has_energy_counter": true,
+ "has_rapl": false,
+ "cpu_w_assumed": 65.0,
+ "scales": [
+  1.0,
+  0.75,
+  0.5,
+  0.25
+ ],
+ "rates": [
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7"
+ ],
+ "scenes": [
+  "basketball_player_vox11_00000200",
+  "dancer_vox11_00000001"
+ ],
+ "n_repeat": 5,
+ "window_s": 2.0,
+ "cooldown_s": 20.0,
+ "date": "2026-12-01 21:39:22",
+ "methode": "plan local GPU (postproc_v2.plane_upsample_grid_torch)",
+ "params": {
+  "0.75": {
+   "kd_k": 16,
+   "grid_r": 2,
+   "ratio": 0.856,
+   "iters": 2,
+   "r2": 2
+  },
+  "0.5": {
+   "kd_k": 16,
+   "grid_r": 1,
+   "ratio": 0.738,
+   "iters": 2,
+   "r2": 2
+  },
+  "0.25": {
+   "kd_k": 12,
+   "grid_r": 1,
+   "ratio": 0.65,
+   "iters": 1,
+   "r2": 2
+  }
+ }
+}
+[REPRISE] 37 configurations deja faites dans /kaggle/working/reconstruction_owlii -> sautees
+[REPRISE] scene basketball_player_vox11_00000200 deja terminee -> sautee
+
+================ SCENE dancer_vox11_00000001 : 2,592,758 points ================
+
+######## s = 0.75 | GPU au repos 26.4 W | points traites 1,519,135 ########
+/tmp/work/PCGCv2/postproc_v2.py:218: UserWarning: scatter_reduce() is in beta and the API may change at any time. (Triggered internally at ../aten/src/ATen/native/TensorAdvancedIndexing.cpp:1615.)
+  seg_min = torch.full((n,), float("inf"), device=dev).scatter_reduce(0, parent, score, reduce="amin", include_self=True)
+  dancer_vox11_00000001 s=0.75 r3 | bpp 0.047 | pts 1,519,135 -> 2,592,758 | D1 71.42 -> 75.08 | D2 75.95 -> 77.29 | P2Plane 0.867 -> 0.885 | MS-SSIM proj 0.739 -> 0.966 | enc 0.643 s 31.4 J | dec 1.742 s 96.0 J | reco 1.853 s 127.4 J
+  dancer_vox11_00000001 s=0.75 r4 | bpp 0.079 | pts 1,519,135 -> 2,592,758 | D1 71.72 -> 76.47 | D2 76.75 -> 79.29 | P2Plane 0.875 -> 0.894 | MS-SSIM proj 0.742 -> 0.971 | enc 0.652 s 31.3 J | dec 1.728 s 95.6 J | reco 1.861 s 128.8 J
+  dancer_vox11_00000001 s=0.75 r5 | bpp 0.133 | pts 1,519,135 -> 2,592,758 | D1 71.97 -> 77.88 | D2 77.05 -> 80.70 | P2Plane 0.881 -> 0.903 | MS-SSIM proj 0.746 -> 0.977 | enc 0.652 s 31.1 J | dec 1.712 s 94.9 J | reco 1.870 s 129.5 J
+  dancer_vox11_00000001 s=0.75 r6 | bpp 0.172 | pts 1,519,135 -> 2,592,758 | D1 72.00 -> 78.28 | D2 77.13 -> 81.19 | P2Plane 0.882 -> 0.906 | MS-SSIM proj 0.746 -> 0.978 | enc 0.662 s 31.7 J | dec 1.745 s 96.3 J | reco 1.875 s 129.5 J
+  dancer_vox11_00000001 s=0.75 r7 | bpp 0.220 | pts 1,519,135 -> 2,592,758 | D1 72.05 -> 78.76 | D2 77.19 -> 81.69 | P2Plane 0.883 -> 0.911 | MS-SSIM proj 0.746 -> 0.979 | enc 0.673 s 32.2 J | dec 1.742 s 96.0 J | reco 1.882 s 130.3 J
+
+######## s = 0.5 | GPU au repos 27.9 W | points traites 701,782 ########
+  dancer_vox11_00000001 s=0.5 r1 | bpp 0.006 | pts 701,782 -> 2,592,758 | D1 62.41 -> 62.62 | D2 63.69 -> 64.24 | P2Plane 0.837 -> 0.825 | MS-SSIM proj 0.652 -> 0.849 | enc 0.357 s 16.9 J | dec 0.824 s 44.8 J | reco 2.048 s 140.3 J
+  dancer_vox11_00000001 s=0.5 r2 | bpp 0.012 | pts 701,782 -> 2,592,758 | D1 66.87 -> 68.39 | D2 68.99 -> 69.91 | P2Plane 0.868 -> 0.854 | MS-SSIM proj 0.715 -> 0.917 | enc 0.355 s 16.7 J | dec 0.823 s 45.5 J | reco 2.042 s 139.9 J
+  dancer_vox11_00000001 s=0.5 r3 | bpp 0.022 | pts 701,782 -> 2,592,758 | D1 68.35 -> 71.35 | D2 71.32 -> 72.81 | P2Plane 0.885 -> 0.870 | MS-SSIM proj 0.733 -> 0.939 | enc 0.355 s 16.7 J | dec 0.823 s 46.0 J | reco 2.043 s 140.2 J
+  dancer_vox11_00000001 s=0.5 r4 | bpp 0.037 | pts 701,782 -> 2,592,758 | D1 68.97 -> 73.91 | D2 73.44 -> 75.92 | P2Plane 0.898 -> 0.882 | MS-SSIM proj 0.739 -> 0.947 | enc 0.358 s 16.5 J | dec 0.822 s 45.3 J | reco 2.061 s 142.2 J
+  dancer_vox11_00000001 s=0.5 r5 | bpp 0.061 | pts 701,782 -> 2,592,758 | D1 69.16 -> 75.54 | D2 74.47 -> 77.78 | P2Plane 0.905 -> 0.889 | MS-SSIM proj 0.743 -> 0.953 | enc 0.362 s 17.1 J | dec 0.832 s 45.2 J | reco 2.081 s 142.6 J
+  dancer_vox11_00000001 s=0.5 r6 | bpp 0.079 | pts 701,782 -> 2,592,758 | D1 69.18 -> 75.99 | D2 74.71 -> 78.28 | P2Plane 0.907 -> 0.891 | MS-SSIM proj 0.744 -> 0.953 | enc 0.366 s 17.2 J | dec 0.832 s 45.1 J | reco 2.087 s 145.2 J
+  dancer_vox11_00000001 s=0.5 r7 | bpp 0.100 | pts 701,782 -> 2,592,758 | D1 69.21 -> 76.43 | D2 74.73 -> 78.75 | P2Plane 0.909 -> 0.894 | MS-SSIM proj 0.745 -> 0.955 | enc 0.364 s 17.0 J | dec 0.822 s 45.5 J | reco 2.103 s 145.6 J
+
+######## s = 0.25 | GPU au repos 27.6 W | points traites 181,966 ########
+  dancer_vox11_00000001 s=0.25 r1 | bpp 0.002 | pts 181,966 -> 2,592,758 | D1 55.22 -> 54.98 | D2 56.60 -> 57.10 | P2Plane 0.770 -> 0.746 | MS-SSIM proj 0.401 -> 0.755 | enc 0.188 s 7.5 J | dec 0.304 s 13.9 J | reco 0.062 s 4.2 J
+  dancer_vox11_00000001 s=0.25 r2 | bpp 0.004 | pts 181,966 -> 2,592,758 | D1 60.70 -> 61.12 | D2 61.31 -> 62.50 | P2Plane 0.814 -> 0.795 | MS-SSIM proj 0.463 -> 0.856 | enc 0.189 s 7.4 J | dec 0.306 s 14.5 J | reco 0.062 s 4.2 J
+  dancer_vox11_00000001 s=0.25 r3 | bpp 0.006 | pts 181,966 -> 2,592,758 | D1 63.18 -> 65.46 | D2 64.05 -> 66.05 | P2Plane 0.843 -> 0.823 | MS-SSIM proj 0.491 -> 0.907 | enc 0.187 s 7.7 J | dec 0.303 s 14.2 J | reco 0.062 s 4.2 J
+  dancer_vox11_00000001 s=0.25 r4 | bpp 0.010 | pts 181,966 -> 2,592,758 | D1 63.96 -> 68.41 | D2 65.91 -> 69.21 | P2Plane 0.863 -> 0.841 | MS-SSIM proj 0.501 -> 0.928 | enc 0.187 s 7.8 J | dec 0.298 s 14.2 J | reco 0.062 s 4.3 J
+  dancer_vox11_00000001 s=0.25 r5 | bpp 0.017 | pts 181,966 -> 2,592,758 | D1 64.31 -> 70.93 | D2 67.15 -> 72.08 | P2Plane 0.879 -> 0.856 | MS-SSIM proj 0.505 -> 0.939 | enc 0.187 s 7.5 J | dec 0.303 s 14.4 J | reco 0.062 s 4.3 J
+  dancer_vox11_00000001 s=0.25 r6 | bpp 0.021 | pts 181,966 -> 2,592,758 | D1 64.33 -> 71.62 | D2 67.43 -> 72.87 | P2Plane 0.884 -> 0.859 | MS-SSIM proj 0.504 -> 0.939 | enc 0.188 s 7.6 J | dec 0.305 s 14.0 J | reco 0.062 s 4.3 J
+  dancer_vox11_00000001 s=0.25 r7 | bpp 0.027 | pts 181,966 -> 2,592,758 | D1 64.38 -> 72.38 | D2 67.71 -> 73.76 | P2Plane 0.887 -> 0.863 | MS-SSIM proj 0.506 -> 0.944 | enc 0.189 s 7.8 J | dec 0.308 s 14.4 J | reco 0.063 s 4.3 J
+
+TERMINE : /kaggle/working/reconstruction_owlii/reco_quality.csv /kaggle/working/reconstruction_owlii/reco_raw.csv
+

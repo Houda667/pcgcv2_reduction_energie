@@ -1,0 +1,12 @@
+# Environnement utilisé sur Kaggle (Python 3.8, CUDA 11.6).
+# PyTorch et MinkowskiEngine s'installent à part : voir docs/reproduire.md.
+#   torch==1.13.1+cu116  (https://download.pytorch.org/whl/cu116)
+#   MinkowskiEngine==0.5.4
+torchac
+open3d
+numpy
+scipy
+pandas<2.0
+tqdm
+h5py
+nvidia-ml-py

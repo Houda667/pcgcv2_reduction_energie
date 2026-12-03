@@ -1,0 +1,8 @@
+side,group,n_modules,time_s_mean,time_s_ci95,gpu_j_mean,gpu_j_ci95,share_gpu_energy_pct,window_min_s,window_ok
+dec,Décodeur up,3,0.0345,0.0005,2.3111,0.0601,5.0081,0.8718,True
+dec,Décodeur conv,3,0.1718,0.004,11.4428,0.4645,24.7967,0.7371,True
+dec,Décodeur IRN (bloc = 3 unités),3,0.3805,0.0132,25.6766,1.2685,55.6414,0.7255,True
+dec,Décodeur classification,3,0.1007,0.0038,6.7161,0.4009,14.5539,0.5509,True
+enc,Encodeur conv,3,0.0597,0.001,4.0017,0.1431,43.2238,0.7647,True
+enc,Encodeur down + latent (regroupé),4,0.0175,0.0006,1.1268,0.1184,12.1707,0.2675,False
+enc,Encodeur IRN (bloc = 3 unités),3,0.0625,0.0019,4.1296,0.2064,44.6055,0.7524,True

@@ -1,0 +1,16 @@
+dans reco_owlii_ssim/decoded : 14 fichiers
+dans reconstruction_owlii/decoded : 136 fichiers
+copiés : 8
+basketball_player_vox11_00000200     s=0p75  OK
+basketball_player_vox11_00000200     s=0p5   OK
+basketball_player_vox11_00000200     s=0p25  OK
+dancer_vox11_00000001                s=0p75  OK
+dancer_vox11_00000001                s=0p5   OK
+dancer_vox11_00000001                s=0p25  OK
+exercise_vox11_00000001              s=0p75  OK
+exercise_vox11_00000001              s=0p5   OK
+exercise_vox11_00000001              s=0p25  OK
+model_vox11_00000001                 s=0p75  OK
+model_vox11_00000001                 s=0p5   OK
+model_vox11_00000001                 s=0p25  OK
+

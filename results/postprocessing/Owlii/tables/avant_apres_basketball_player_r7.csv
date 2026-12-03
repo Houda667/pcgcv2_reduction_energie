@@ -1,0 +1,5 @@
+scaling_factor,Points | avant,Points | après,bpp,D1 (dB) | avant,D1 (dB) | après,D1 (dB) | Δ après vs dense,D2 (dB) | avant,D2 (dB) | après,D2 (dB) | Δ après vs dense,Plane-to-plane | avant,Plane-to-plane | après,Plane-to-plane | Δ après vs dense,SSIM proj. | avant,SSIM proj. | après,SSIM proj. | Δ après vs dense,MS-SSIM proj. | avant,MS-SSIM proj. | après,MS-SSIM proj. | Δ après vs dense
+1.0,2925514,2925514,0.375,82.76,82.76,0.0,86.98,86.98,0.0,0.946,0.946,0.0,0.9934,0.9934,0.0,0.996,0.996,0.0
+0.75,1717924,2925514,0.221,72.05,78.81,-3.95,77.07,82.12,-4.86,0.88,0.91,-0.036,0.0351,0.9605,-0.0329,0.748,0.981,-0.015
+0.5,795503,2925514,0.101,69.21,76.45,-6.31,74.63,79.09,-7.89,0.91,0.895,-0.051,0.0311,0.8706,-0.1228,0.737,0.953,-0.043
+0.25,206847,2925514,0.027,64.4,72.6,-10.16,67.65,74.11,-12.87,0.89,0.865,-0.081,0.0557,0.8834,-0.11,0.499,0.945,-0.051

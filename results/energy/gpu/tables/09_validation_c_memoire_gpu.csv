@@ -1,0 +1,8 @@
+scene,rate,n_points,enc_torch_peak_alloc_mb,enc_torch_peak_reserved_mb,enc_nvml_peak_delta_mb,enc_nvml_peak_abs_mb,enc_paper_mb,dec_torch_peak_alloc_mb,dec_torch_peak_reserved_mb,dec_nvml_peak_delta_mb,dec_nvml_peak_abs_mb,dec_paper_mb,enc_nvml_sur_papier,dec_nvml_sur_papier
+redandblack,r1,757691,129.6,128.0,128.0,3609.2,333.0,1811.9,1952.0,2214.0,5695.2,1273.0,0.4,1.7
+redandblack,r2,757691,128.9,0.0,0.0,4127.2,333.0,1798.6,1268.0,1528.0,5655.2,1273.0,0.0,1.2
+redandblack,r3,757691,129.3,0.0,0.0,4011.2,333.0,1795.3,1408.0,1666.0,5677.2,1273.0,0.0,1.3
+redandblack,r4,757691,128.9,0.0,0.0,4513.2,333.0,1792.1,1034.0,1288.0,5801.2,1273.0,0.0,1.0
+redandblack,r5,757691,128.9,0.0,0.0,4463.2,333.0,1786.3,1284.0,1538.0,6001.2,1273.0,0.0,1.2
+redandblack,r6,757691,128.9,0.0,0.0,4951.2,333.0,1788.9,896.0,1148.0,6099.2,1273.0,0.0,0.9
+redandblack,r7,757691,128.9,0.0,0.0,5153.2,333.0,1787.7,774.0,1150.0,6303.2,1273.0,0.0,0.9

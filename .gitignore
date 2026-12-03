@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Données et poids (non redistribués : voir docs/donnees.md)
+*.ply
+*.pth
+*.bin
+*.h5
+ckpts/
+datasets/
+
+# Binaires de PCGCv2
+tmc3
+pc_error_d
+
+# Logs HWiNFO bruts et sorties locales
+*hwinfo*.csv
+results_cpu_*_wsl/
+out/
+raw_results/
+
+# Système
+.DS_Store
+Thumbs.db

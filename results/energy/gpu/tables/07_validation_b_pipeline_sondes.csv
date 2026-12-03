@@ -1,0 +1,15 @@
+scene,rate,side,total_isole_s,total_sondes_s,somme_sondes_pct_total,residuel_pct,somme_isoles_appariés_pct_total,surcout_mode_isole_pct,E_sondes_pct_total,E_isoles_pct_total
+redandblack,r1,dec,0.92,0.99,98.99,1.01,106.99,8.0,99.48,107.05
+redandblack,r2,dec,0.93,0.97,99.06,0.94,109.78,10.72,99.5,114.25
+redandblack,r3,dec,0.93,0.97,98.93,1.07,109.22,10.29,98.52,114.09
+redandblack,r4,dec,0.92,1.01,99.05,0.95,106.05,6.99,99.22,110.58
+redandblack,r5,dec,0.93,1.0,98.37,1.63,107.22,8.85,98.31,108.45
+redandblack,r6,dec,0.94,0.99,98.65,1.35,108.1,9.45,98.59,110.29
+redandblack,r7,dec,0.95,1.0,98.77,1.23,109.17,10.4,98.76,111.52
+redandblack,r1,enc,0.35,0.33,96.15,3.85,105.38,9.22,99.49,105.94
+redandblack,r2,enc,0.35,0.33,96.72,3.28,106.63,9.91,95.7,101.86
+redandblack,r3,enc,0.35,0.32,95.98,4.02,110.8,14.82,92.0,104.36
+redandblack,r4,enc,0.36,0.33,96.7,3.3,111.36,14.65,98.31,101.61
+redandblack,r5,enc,0.36,0.34,96.59,3.41,107.68,11.09,81.91,111.72
+redandblack,r6,enc,0.37,0.33,96.8,3.2,111.79,14.99,94.46,114.11
+redandblack,r7,enc,0.37,0.33,96.83,3.17,111.37,14.53,96.63,116.68
