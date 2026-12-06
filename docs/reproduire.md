@@ -37,13 +37,6 @@ python measure_pcgcv2_cpu_wsl.py --hwinfo-log /mnt/c/.../hwinfo.csv --report res
 python measure_pcgcv2_cpu_wsl.py --hwinfo-log <log_pruning>.csv --report <run_pruning> --merge-with <run_precedent>
 ```
 
-3. Si le log présente des ruptures d'horodatage, `recover_pcgcv2_energy.py` recalcule les deux sessions avec les horodatages reconstruits (voir [methodologie_energie.md](methodologie_energie.md)) :
-
-```bash
-python recover_pcgcv2_energy.py --pruning-run <run_pruning> --pruning-log <log_pruning>.csv \
-  --base-run <run_precedent> --output <nouveau_dossier>
-```
-
 ## 4. `scaling_factor` et post-traitement (notebooks 02 à 04)
 
 | Jeu | `SCENES` (scaling) | `RES` |
