@@ -28,7 +28,7 @@ Exemple : le script indique qu'un bloc a tourné de 21:24:04 à 21:24:10 ; on r�
 - **Intégration** : la puissance de chaque intervalle HWiNFO est multipliée par la durée de recouvrement avec la fenêtre du bloc. Une fenêtre doit contenir au moins **4 intervalles complets** ; sinon elle n'a pas d'estimation d'énergie.
 - **Fenêtres d'environ 6 s** pour la plupart des modules, avec un nombre d'appels calibré (par exemple 1 680 à 1 961 appels pour le tri, 2 appels pour `dec.18_pruning2`).
 - **Pruning** : chaque appel a besoin de sa propre carte de coordonnées, donc la taille des lots est limitée par la RAM de WSL. Un contrôle préalable vérifie qu'un lot réel couvre assez d'intervalles du log avant de lancer les répétitions.
-- **Répétitions** : 5 par module, dans un ordre aléatoire ; IC à 95 % (Student).
+- **Répétitions** : 5 par module, dans un ordre aléatoire ; IC à 95 %.
 - **Fusion de deux sessions** (`--merge-with`) : les modules de pruning ont été remesurés dans une seconde session (log à 100 ms) ; ils remplacent les lignes correspondantes de la première.
 
 ### Horodatages reconstruits — `src/recover_pcgcv2_energy.py`
