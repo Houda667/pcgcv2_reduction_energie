@@ -11,7 +11,6 @@ PCGCv2 mélange des modules exécutés sur **GPU** (convolutions creuses Minkows
   1. *modules isolés* : chaque module est exécuté seul sur une copie neuve de son entrée (`fresh()`, cartes de voisinage reconstruites à froid) ;
   2. *pipeline réel avec sondes* : des sondes (hooks) mesurent les mêmes modules pendant un vrai `coder.encode` / `coder.decode`.
   Au décodeur, la somme des modules isolés vaut 108 % du total mesuré, contre 99 % (+ 1 % résiduel) dans le pipeline réel. L'écart d'environ 9 % vient du coût de reconstruction à froid des cartes de voisinage, et non d'une énergie supplémentaire du codec (voir `results/energy/gpu/tables/06_*` à `08_*`).
-- **Limite** : RAPL n'est pas disponible sur Kaggle, donc l'énergie CPU n'y est pas mesurée.
 
 ## 2. Énergie CPU (WSL + HWiNFO64) — `src/measure_pcgcv2_cpu_wsl.py`
 
