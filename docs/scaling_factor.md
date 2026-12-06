@@ -14,7 +14,7 @@ Avant l'encodage, le nuage est **réduit** : coordonnées × `s`, puis arrondi s
 - Valeurs exécutées **l'une après l'autre**, avec 20 s de refroidissement entre deux valeurs.
 - Pour chaque valeur : débits r1 à r7 × **7 répétitions** (+ 1 échauffement non compté).
 - Chaque mesure répète l'encodage (ou le décodage) pendant au moins 2 s (`WINDOW_S`), puis divise par le nombre d'appels.
-- **Énergie** : GPU, carte entière (NVML). Option `CPU_W=65` : colonne d'*estimation* CPU (65 W supposés × temps, pas une mesure).
+- **Énergie** : GPU, carte entière (NVML).
 - **Qualité** : bpp (rapporté au nombre de points du nuage original), PSNR D1 et D2 (`pc_error`), plus plane-to-plane, SSIM et MS-SSIM par projection ([metriques.md](metriques.md)), calculés en dehors des mesures d'énergie.
 - Un nuage par jeu : andrew (MVUB, RES = 512), redandblack (8iVFB, RES = 1024), basketball_player (Owlii, RES = 2048).
 
