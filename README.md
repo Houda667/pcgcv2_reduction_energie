@@ -27,8 +27,18 @@ Les expériences portent sur **12 nuages de points** issus de trois jeux de donn
 ### 1. Où va l'énergie de PCGCv2 ? (redandblack, 8iVFB)
 
 - **Le CPU compte pour environ un tiers de l'énergie totale.** Encodage + décodage au débit r1 : 94,7 J, dont 30,2 J côté CPU (31,9 %). Sur r1 à r7, cette part varie de 31,5 % à 37,1 % ([tableau](results/energy/gpu_cpu_combined/tables/energie_gpu_cpu_redandblack_r1_r7.csv)).
-- **Côté décodeur, le pruning domine l'énergie CPU** : de 85,7 % à 93,3 % de l'énergie CPU des modules du décodeur mesurés, selon le débit. Le dernier pruning (`dec.18_pruning2`) en représente à lui seul environ 70 % ([tableau](results/energy/cpu_wsl/tables/energie_cpu_par_module_r1_r7.csv)).
-- **Côté encodeur, c'est le codage des coordonnées G-PCC (`tmc3`)** : de 80,8 % (r7) à 95,1 % (r1) de l'énergie CPU des modules de l'encodeur mesurés (tri, codage entropique, `tmc3`).
+- **Côté décodeur, le pruning domine l'énergie CPU** : de 85,7 % à 93,3 % de l'énergie CPU des modules du décodeur mesurés, selon le débit ([tableau](results/energy/cpu_wsl/tables/energie_cpu_par_module_r1_r7.csv)).
+  > **Qu'est-ce que le pruning ?** Le décodeur de PCGCv2 reconstruit le nuage en **trois niveaux successifs**, du nuage latent (résolution divisée par 8) jusqu'à la pleine résolution, en doublant la résolution à chaque niveau. À chaque niveau, une convolution de sur-échantillonnage génère des voxels candidats, une couche de classification estime pour chacun la probabilité d'être occupé, puis le **pruning** ne garde que les *k* voxels les plus probables (*k* = nombre de points de ce niveau, transmis par l'encodeur) et supprime les autres. Ce tri top-*k* s'exécute en partie sur le CPU.
+  >
+  > | Module | Niveau de reconstruction | Résolution produite | Part de l'énergie CPU du décodeur (moyenne r1–r7) |
+  > |---|---|:---:|:---:|
+  > | `dec.08_pruning0` | 1ᵉʳ niveau | 1/4 de la pleine résolution | ≈ 3,5 % |
+  > | `dec.13_pruning1` | 2ᵉ niveau | 1/2 de la pleine résolution | ≈ 15,4 % |
+  > | `dec.18_pruning2` | 3ᵉ niveau (dernier) | pleine résolution | ≈ 70,9 % |
+  >
+  > Le dernier niveau coûte le plus cher, car c'est lui qui trie le plus grand nombre de voxels candidats.
+- **Côté encodeur, c'est le codage des coordonnées par G-PCC (`tmc3`)** : de 80,8 % (r7) à 95,1 % (r1) de l'énergie CPU des modules de l'encodeur mesurés (tri, codage entropique, `tmc3`).
+  > **Qu'est-ce que `tmc3` ?** C'est le codec de référence MPEG G-PCC (TMC13). PCGCv2 l'utilise pour compresser **sans perte** (codage octree) les coordonnées du nuage latent, c'est-à-dire la position des points après les trois réductions de résolution de l'encodeur. Les caractéristiques (*features*) associées à ces points sont, elles, compressées **avec perte** par le codage entropique appris (`torchac`). Au décodage, `tmc3` restitue ces coordonnées à l'identique (`dec.01_tmc3_decode+sort`).
 - **Sur GPU**, les blocs IRN du décodeur représentent 55,6 % de l'énergie GPU du décodeur à r1 ([tableau](results/energy/gpu/tables/02_profil_par_groupe_redandblack_r1.csv)).
 
 ### 2. `scaling_factor` : moins d'énergie, moins de qualité
