@@ -14,7 +14,7 @@ Le PSNR mesure des **distances** entre points : il voit mal ce qui frappe l'œil
 
 ## Points d'attention
 
-- `ssim_proj` réagit très fortement aux trous : avant reconstruction, il vaut entre 0,01 et 0,07 sur les 12 nuages, quelle que soit la valeur de `s` < 1. Il voit bien le gain du post-traitement, mais ne distingue pas les valeurs de `s` entre elles.
+- `ssim_proj` réagit très fortement aux trous : avant reconstruction, il vaut entre 0,01 et 0,07 sur les 12 nuages, quelle que soit la valeur de `s` < 1. Il voit bien le gain du post-traitement.
 - `ssim_proj` est la métrique de projection retenue dans les tableaux du README : c'est elle qui mesure le plus directement le comblement des trous par le post-traitement.
 - `ms_ssim_proj` voit aussi le gain et classe en plus les valeurs de `s` entre elles ; ses valeurs restent disponibles dans `results/postprocessing/<jeu>/tables/`.
 - `p2plane` est **peu sensible aux trous** : un nuage clairsemé garde des normales lisses et peut même être avantagé. Sa « part récupérée » est négative à `s` = 0.5 et 0.25.
