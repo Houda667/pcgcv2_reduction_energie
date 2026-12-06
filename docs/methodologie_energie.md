@@ -6,7 +6,7 @@ PCGCv2 mélange des modules exécutés sur **GPU** (convolutions creuses Minkows
 
 - **Capteur** : compteur d'énergie NVML (`nvmlDeviceGetTotalEnergyConsumption`) de la carte GPU entière.
 - **Fenêtre de mesure** : le capteur est lent, donc chaque module est répété jusqu'à environ 1 s de mesure (entre 3 et 400 appels), puis l'énergie est divisée par le nombre d'appels. Une fenêtre de moins de 0,5 s est jugée peu fiable (`window_ok = False`) : les petits modules de l'encodeur (down + latent) sont alors regroupés.
-- **Répétitions** : 7 répétitions par module ; intervalles de confiance à 95 % (Student).
+- **Répétitions** : 7 répétitions par module , intervalles de confiance à 95 %.
 - **Deux méthodes, pour se valider l'une l'autre** :
   1. *modules isolés* : chaque module est exécuté seul sur une copie neuve de son entrée (`fresh()`, cartes de voisinage reconstruites à froid) ;
   2. *pipeline réel avec sondes* : des sondes (hooks) mesurent les mêmes modules pendant un vrai `coder.encode` / `coder.decode`.
