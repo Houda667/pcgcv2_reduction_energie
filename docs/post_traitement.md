@@ -23,8 +23,6 @@ Un voxel décodé `v` (grille réduite) provient des voxels originaux `u` tels q
 | `plane_upsample_grid` | CPU (numpy) | cube (2r+1)³ par hachage |
 | `plane_upsample_grid_torch` | GPU (torch) | même algorithme que `plane_upsample_grid` ; le nuage reste sur le GPU |
 
-Pour les gros nuages (Owlii, jusqu'à environ 6 millions de candidats), les décompositions propres sur GPU sont faites **par blocs d'environ 1 million de matrices 3×3**, car le solveur cuSOLVER refuse les lots trop grands. Le résultat est identique.
-
 ## Protocole (`src/reconstruction_experiment.py`)
 
 - `s` = 1 (dense, re-mesuré dans la même campagne), 0.75, 0.5, 0.25 ; débits r1 à r7 ; 5 répétitions pour l'énergie et la latence.
