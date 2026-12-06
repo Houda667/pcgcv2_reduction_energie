@@ -31,13 +31,7 @@ Exemple : le script indique qu'un bloc a tourné de 21:24:04 à 21:24:10 ; on r�
 - **Répétitions** : 5 par module, dans un ordre aléatoire ; IC à 95 %.
 - **Fusion de deux sessions** (`--merge-with`) : les modules de pruning ont été remesurés dans une seconde session (log à 100 ms) ; ils remplacent les lignes correspondantes de la première.
 
-### Horodatages reconstruits — `src/recover_pcgcv2_energy.py`
-
-Les logs HWiNFO présentaient des ruptures d'horodatage : des fractions de seconde semblaient avoir perdu leurs zéros de tête. Le script de récupération complète ces fractions à 5 chiffres (hypothèse « fraction terminant par 03 »), ce qui supprime toutes les ruptures (par exemple 324 → 0 et 7 → 0 pour r1) et redonne une période médiane cohérente (0,109 s et 0,501 s). Cette hypothèse **n'a pas été vérifiée de façon indépendante** : les valeurs CPU sont provisoires. Les logs et les mesures d'origine ne sont pas modifiés ; la reconstruction et les empreintes SHA-256 des logs sont tracées dans les fichiers produits.
-
 ## 3. Combinaison GPU + CPU
 
 Le tableau `results/energy/gpu_cpu_combined/` additionne, pour chaque débit :
 énergie GPU des modules GPU + énergie GPU des modules mixtes + énergie CPU des modules mixtes + énergie CPU des modules CPU.
-
-Les deux parties viennent de machines différentes (GPU Kaggle, CPU du PC local) : le total est une **estimation** du coût d'un appel complet, pas une mesure sur une seule machine.
