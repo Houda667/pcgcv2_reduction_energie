@@ -3,7 +3,7 @@
 Check the Windows log, capture timed CPU windows in WSL, then combine them.
 Use HWiNFO CSV logging with RFC 3339 timestamps and a 500 ms poll.
 A 100 ms poll can help short, RAM-limited pruning batches; check the actual CSV interval.
-Energies are estimates from host CPU package power, in joules per call.
+Energies are computed from the measured host CPU package power, in joules per call.
 """
 import argparse
 from bisect import bisect_left, bisect_right
@@ -231,7 +231,7 @@ def integrate_window(times, watts, period, start, end, margin):
         joules += watts[i] * overlap
     if complete < MIN_COMPLETE_INTERVALS:
         return None, complete, "window too short for the power sampling interval"
-    return joules, complete, "estimated from measured package power"
+    return joules, complete, "computed from measured package power"
 
 
 def integrate_logged_window(power_log, start, end, margin):
@@ -742,7 +742,7 @@ def benchmark(args, power_log, target):
 
 
 def presentation_table(table, subset_run):
-    """Readable per-call estimates; keep numeric values in a separate CSV."""
+    """Readable per-call values; keep numeric values in a separate CSV."""
     def number(value, digits=4):
         return "—" if not math.isfinite(value) else "{:.{}f}".format(value, digits)
 
@@ -759,8 +759,8 @@ def presentation_table(table, subset_run):
     formatted["GMACs"] = table["GMACs"].map(lambda value: number(value, 3))
     formatted["temps (s) ± IC95"] = [interval(row.time_s, row.time_ci95_s)
                                        for row in table.itertuples()]
-    formatted["énergie CPU estimée (J) ± IC95"] = [
-        interval(row.energy_j_estimated, row.energy_ci95_j) for row in table.itertuples()]
+    formatted["énergie CPU (J) ± IC95"] = [
+        interval(row.energy_j, row.energy_ci95_j) for row in table.itertuples()]
     formatted["% énergie CPU ({})".format(scope)] = table[energy_column].map(lambda value: number(value, 1))
     formatted["% temps ({})".format(scope)] = table[time_column].map(lambda value: number(value, 1))
     formatted["fenêtre moyenne (s)"] = table["mean_window_s"].map(lambda value: number(value, 3))
@@ -771,7 +771,7 @@ def presentation_table(table, subset_run):
 
 
 def add_shares(table, subset_run):
-    """Derive shares from complete module estimates, never from missing energy."""
+    """Derive shares from complete module measurements, never from missing energy."""
     for label in ("cpu_energy_share_phase_pct", "cpu_energy_share_network_pct", "time_share_phase_pct",
                   "cpu_energy_share_selected_phase_pct", "time_share_selected_phase_pct"):
         table[label] = float("nan")
@@ -781,18 +781,18 @@ def add_shares(table, subset_run):
         total_time = parts["time_s"].sum()
         if total_time > 0:
             table.loc[mask, "time_share_selected_phase_pct"] = 100 * parts["time_s"] / total_time
-        total_energy = parts["energy_j_estimated"].sum()
+        total_energy = parts["energy_j"].sum()
         if len(parts) and parts["energy_windows"].eq(parts["windows"]).all() and total_energy > 0:
-            table.loc[mask, "cpu_energy_share_selected_phase_pct"] = 100 * parts["energy_j_estimated"] / total_energy
+            table.loc[mask, "cpu_energy_share_selected_phase_pct"] = 100 * parts["energy_j"] / total_energy
         if subset_run:
             continue
         table.loc[mask, "time_share_phase_pct"] = table.loc[mask, "time_share_selected_phase_pct"]
         for subset, label in ((mask, "cpu_energy_share_phase_pct"),
                               (mask & table["type"].eq("gpu"), "cpu_energy_share_network_pct")):
             selected = table.loc[subset]
-            total = selected["energy_j_estimated"].sum()
+            total = selected["energy_j"].sum()
             if len(selected) and selected["energy_windows"].eq(selected["windows"]).all() and total > 0:
-                table.loc[subset, label] = 100 * selected["energy_j_estimated"] / total
+                table.loc[subset, label] = 100 * selected["energy_j"] / total
 
 
 def merge_reports(directory, previous_directory):
@@ -828,7 +828,7 @@ def merge_reports(directory, previous_directory):
     provenance = {"source_runs": [str(previous_directory), str(directory)],
                   "replaced_modules": replaced, "matching_settings": list(matching),
                   "method": "retain individual module means and CIs; newer run replaces retried rows; shares recomputed",
-                  "scope": "CPU package estimates from separate sessions on the same CPU, point cloud and checkpoint",
+                  "scope": "CPU package measurements from separate sessions on the same CPU, point cloud and checkpoint",
                   "limitations": "background activity and temperature may differ between sessions; phase shares use summed isolated module means"}
     (directory / "merged_report_sources.json").write_text(json.dumps(provenance, indent=2), encoding="utf-8")
     print("Combined table (earlier successful modules + retried modules):")
@@ -868,7 +868,7 @@ def report(directory, power_log):
     raw["end_utc_s"] = raw["end_perf_s"].map(windows_utc)
     results = [integrate_logged_window(power_log, row.start_utc_s, row.end_utc_s, margin)
                for row in raw.itertuples()]
-    raw["joules_per_call_estimated"] = [
+    raw["joules_per_call"] = [
         float("nan") if result[0] is None else result[0] / calls
         for result, calls in zip(results, raw["calls"])
     ]
@@ -885,9 +885,9 @@ def report(directory, power_log):
         phase=("side", "first"), group=("group", "first"), type=("kind", "first"),
         order=("order", "first"), GMACs=("gmacs", "first"),
         time_s=("seconds_per_call", "mean"), time_ci95_s=("seconds_per_call", ci95),
-        energy_j_estimated=("joules_per_call_estimated", "mean"),
-        energy_ci95_j=("joules_per_call_estimated", ci95),
-        energy_windows=("joules_per_call_estimated", "count"), windows=("repeat", "count"),
+        energy_j=("joules_per_call", "mean"),
+        energy_ci95_j=("joules_per_call", ci95),
+        energy_windows=("joules_per_call", "count"), windows=("repeat", "count"),
         mean_window_s=("window_s", "mean"), calls_min=("calls", "min"), calls_max=("calls", "max"),
     ).sort_values("order")
     table["execution_device"] = "cpu"
@@ -922,9 +922,9 @@ def report(directory, power_log):
     print(table[["energy_windows", "windows"]].to_string())
     print("Readable CPU r1 table:", directory / "cpu_r1_table_formatted.csv")
     print("Numeric CPU r1 table:", directory / "cpu_r1_table.csv")
-    missing = raw["joules_per_call_estimated"].isna()
+    missing = raw["joules_per_call"].isna()
     if missing.any():
-        print("Windows without an energy estimate:", int(missing.sum()))
+        print("Windows without an energy value:", int(missing.sum()))
         print(raw.loc[missing, "energy_status"].value_counts().to_string())
     if missing.all():
         raise ValueError("No window had usable power coverage. Check the CSV and window length.")

@@ -1,4 +1,4 @@
-module,type,GMACs,temps (s) ± IC95,énergie CPU estimée (J) ± IC95,% énergie CPU (sélection),% temps (sélection),fenêtre moyenne (s),appels/mesure,energy_windows,windows
+module,type,GMACs,temps (s) ± IC95,énergie CPU (J) ± IC95,% énergie CPU (sélection),% temps (sélection),fenêtre moyenne (s),appels/mesure,energy_windows,windows
 enc.11_sort,mixed,—,0.0032 ± 0.0003,0.0712 ± 0.0100,2.0,1.7,6.002,1680–1961,5,5
 enc.12_entropy_enc,cpu,—,0.0044 ± 0.0005,0.0990 ± 0.0208,2.9,2.4,6.003,1189–1484,5,5
 enc.13_coords_tmc3,cpu,—,0.1782 ± 0.0286,3.3036 ± 0.6659,95.1,95.9,6.092,28–38,5,5

@@ -173,7 +173,7 @@ python -u scaling_experiment.py
 # 4. Campagne post-traitement (4 nuages 8iVFB)
 SCALES=1.0,0.75,0.5,0.25 RATES=r1,r2,r3,r4,r5,r6,r7 \
 SCENES=longdress_vox10_1300,loot_vox10_1200,redandblack_vox10_1550,soldier_vox10_0690 \
-RES=1024 N_REPEAT=5 WINDOW_S=2.0 COOLDOWN_S=20 CPU_W=65 N_MODE=transmis OUT=out/reconstruction_8ivfb \
+RES=1024 N_REPEAT=5 WINDOW_S=2.0 COOLDOWN_S=20 N_MODE=transmis OUT=out/reconstruction_8ivfb \
 python -u reconstruction_experiment.py
 ```
 

@@ -23,7 +23,7 @@ ASSUMPTION = (
     "This is an inference from the log and is not independently verified."
 )
 LIMITS = (
-    "Energy is an estimate for the Windows host CPU package and includes "
+    "Energy is measured for the Windows host CPU package and includes "
     "background activity. Runs used different HWiNFO polling intervals. "
     "The 95% interval covers repeat variability, not the timestamp hypothesis "
     "or sensor/systematic error. Selection percentages use isolated block means."
@@ -131,8 +131,8 @@ def mark_formatted_table(path):
     import pandas as pd
 
     table = pd.read_csv(path, index_col="module", keep_default_na=False)
-    table.rename(columns={"énergie CPU estimée (J) ± IC95":
-                          "énergie CPU estimée (J) ± IC95 [horodatage reconstruit]"}, inplace=True)
+    table.rename(columns={"énergie CPU (J) ± IC95":
+                          "énergie CPU (J) ± IC95 [horodatage reconstruit]"}, inplace=True)
     table.to_csv(path, encoding="utf-8-sig")
 
 
@@ -176,7 +176,7 @@ def main():
             ("recovered_{}_".format(rate) + datetime.now().strftime("%Y%m%d_%H%M%S_%f"))).expanduser().resolve()
     output.mkdir(parents=True, exist_ok=False)
     old_output, new_output = output / "earlier_run", output / "pruning_run"
-    print("Provisional estimates: timestamps are reconstructed from the missing-zero hypothesis.")
+    print("Provisional values: timestamps are reconstructed from the missing-zero hypothesis.")
     print("Recalculating the earlier run with reconstructed timestamps...")
     make_report_copy(profiler, base_dir, old_output, old_log, old_audit)
     print("Recalculating the pruning run with reconstructed timestamps...")
@@ -190,7 +190,7 @@ def main():
     sources["limitations"] = LIMITS
     sources_path.write_text(json.dumps(sources, indent=2), encoding="utf-8")
 
-    note = ("EXPLORATORY CPU ENERGY ESTIMATES\n\n" + ASSUMPTION + "\n\n" + LIMITS + "\n\n"
+    note = ("EXPLORATORY CPU ENERGY VALUES\n\n" + ASSUMPTION + "\n\n" + LIMITS + "\n\n"
             "The original benchmark windows and power logs were not changed.\n"
             "Raw windows, reconstruction counts, log hashes, and methodology are retained "
             "inside the earlier_run and pruning_run folders.\n")

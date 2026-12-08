@@ -52,7 +52,7 @@ N_REPEAT=7 WINDOW_S=2.0 COOLDOWN_S=20 OUT=<dossier> python -u scaling_experiment
 
 # campagne post-traitement (4 scènes ; ≈ 3 à 4 h sur 8iVFB, 2 à 3 h par scène sur Owlii)
 SCALES=1.0,0.75,0.5,0.25 RATES=r1,r2,r3,r4,r5,r6,r7 SCENES=<4 scènes séparées par des virgules> RES=<res> \
-N_REPEAT=5 WINDOW_S=2.0 COOLDOWN_S=20 CPU_W=65 N_MODE=transmis CHECK=0 RESUME=1 OUT=<dossier> \
+N_REPEAT=5 WINDOW_S=2.0 COOLDOWN_S=20 N_MODE=transmis CHECK=0 RESUME=1 OUT=<dossier> \
 python -u reconstruction_experiment.py
 ```
 

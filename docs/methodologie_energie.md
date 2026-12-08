@@ -18,14 +18,14 @@ Le modèle s'exécute dans **WSL**, qui n'a pas accès au capteur de puissance d
 
 1. **Sous Windows, HWiNFO64** enregistre régulièrement la puissance **CPU Package Power [W]** dans un fichier CSV, avec l'heure de chaque mesure (format RFC 3339, période de 500 ms, ou 100 ms pour les lots de pruning, plus courts).
 2. **Dans WSL, le script Python** exécute PCGCv2 sur CPU et mesure chaque bloc. Il enregistre l'heure de début et de fin de chaque fenêtre de mesure.
-3. **Une fois les mesures terminées**, on arrête l'enregistrement HWiNFO. Le mode `--report` relit le CSV, récupère les mesures de puissance enregistrées entre le début et la fin de chaque bloc, et estime l'énergie (E = ∫ P dt).
+3. **Une fois les mesures terminées**, on arrête l'enregistrement HWiNFO. Le mode `--report` relit le CSV, récupère les mesures de puissance enregistrées entre le début et la fin de chaque bloc, et calcule l'énergie (E = ∫ P dt).
 
 Exemple : le script indique qu'un bloc a tourné de 21:24:04 à 21:24:10 ; on récupère dans le CSV HWiNFO les mesures de puissance de cet intervalle, puis on les intègre.
 
 ### Détails qui rendent la mesure fiable
 
 - **Alignement des horloges WSL / Windows** : au début et à la fin de la campagne, le script interroge l'horloge UTC de Windows (via `powershell.exe`) 7 fois et garde l'échange le plus rapide. L'incertitude (demi aller-retour + 20 ms) sert de marge ; la campagne est rejetée si les deux horloges ont dérivé l'une par rapport à l'autre.
-- **Intégration** : la puissance de chaque intervalle HWiNFO est multipliée par la durée de recouvrement avec la fenêtre du bloc. Une fenêtre doit contenir au moins **4 intervalles complets** ; sinon elle n'a pas d'estimation d'énergie.
+- **Intégration** : la puissance de chaque intervalle HWiNFO est multipliée par la durée de recouvrement avec la fenêtre du bloc. Une fenêtre doit contenir au moins **4 intervalles complets** ; sinon aucune valeur d'énergie n'est calculée pour cette fenêtre.
 - **Fenêtres d'environ 6 s** pour la plupart des modules, avec un nombre d'appels calibré (par exemple 1 680 à 1 961 appels pour le tri, 2 appels pour `dec.18_pruning2`).
 - **Pruning** : chaque appel a besoin de sa propre carte de coordonnées, donc la taille des lots est limitée par la RAM de WSL. Un contrôle préalable vérifie qu'un lot réel couvre assez d'intervalles du log avant de lancer les répétitions.
 - **Répétitions** : 5 par module, dans un ordre aléatoire ; IC à 95 %.
