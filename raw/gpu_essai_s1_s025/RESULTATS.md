@@ -1,8 +1,8 @@
 # Essai principal : codec de référence (`s = 1`) contre `s = 0,25` + sur-échantillonnage guidé par plan local
 
 Exécution du 8 décembre 2026 (21 h 31) sur Kaggle : Tesla T4, pilote 580.178.04, PyTorch 1.13.1+cu116,
-MinkowskiEngine 0.5.4. Notebook : `reproduce/essai_rejoue_s1_s025_kaggle.ipynb` ; version exécutée avec ses sorties :
-`reproduce/essai_rejoue_s1_s025_kaggle_execute.ipynb` (même code ; seul le texte de présentation diffère).
+MinkowskiEngine 0.5.4. Notebook exécuté, avec ses sorties :
+`reproduce/essai_rejoue_s1_s025_kaggle_execute.ipynb`.
 Fichiers bruts : ce dossier (contenu de `essai_s1_s025_resultats.zip`,
 SHA-256 `9fa0de69ee1f7b2cb52224b9db9bbc896138575f571ef78df0d072f608550105`).
 
