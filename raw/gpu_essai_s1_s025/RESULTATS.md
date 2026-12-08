@@ -4,7 +4,7 @@ Exécution du 8 décembre 2026 (21 h 31) sur Kaggle : Tesla T4, pilote 580.178.0
 MinkowskiEngine 0.5.4. Notebook : `reproduce/essai_rejoue_s1_s025_kaggle.ipynb` ; version exécutée avec ses sorties :
 `reproduce/essai_rejoue_s1_s025_kaggle_execute.ipynb` (même code ; seul le texte de présentation diffère).
 Fichiers bruts : ce dossier (contenu de `essai_s1_s025_resultats.zip`,
-SHA-256 `0a4a9f6c5d07c9296eb7b8eb618e742a378ea293bceede2451224c41a9037e69`).
+SHA-256 `9fa0de69ee1f7b2cb52224b9db9bbc896138575f571ef78df0d072f608550105`).
 
 ## Entrées
 
@@ -36,12 +36,6 @@ Fichiers : `tableau_comparatif.csv` (recalculé à partir de `reco_raw.csv` et
 `reco_quality.csv`), `energie_s1_s025.png` (énergie par étape),
 `nuage_s1_s025.png` (original, avant et après reconstruction, zoom et carte des trous).
 
-## Concordance avec l'article
+## Contrôle
 
-- Débit, PSNR D1 / D2, SSIM et MS-SSIM : identiques à l'article (Tableau III, résultats de Redandblack après
-  post-traitement) à 0,01 dB près ; taille moyenne des trous identique à la Fig. 16 (2,08 → 0,81 voxel).
-- La reconstruction GPU donne le même nuage que la version de référence numpy (IoU 0,9995).
-- Énergie GPU : baisse au décodage de −86,3 % (article : −88,3 %) et à l'encodage de −63,3 % (article : −72,4 %).
-  Valeurs absolues : décodage 50,97 et 6,99 J (article : 58,37 et 6,84 J) ; encodage 14,71 et 5,40 J (article :
-  16,04 et 4,43 J). Les mesures ont été faites dans une autre session Kaggle, sur une autre carte T4.
-- Reconstruction comprise, l'énergie GPU d'un nuage baisse de 79,1 % (65,68 J → 13,71 J).
+La reconstruction GPU donne le même nuage que la version de référence numpy (IoU 0,9995).

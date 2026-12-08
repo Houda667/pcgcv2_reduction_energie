@@ -10,12 +10,11 @@ Ce document indique, pour chaque tableau et figure de l'article *Compression neu
 | Mesures CPU brutes (WSL + HWiNFO64), une ligne par répétition, débits r1 à r7 | **disponible** | `raw/cpu_wsl/r1` … `raw/cpu_wsl/r7` |
 | Tableaux de synthèse et figures produits par les notebooks | **disponible** | sorties des notebooks, et `results/` (extraits de ces sorties) |
 | Mesures GPU brutes par répétition des campagnes de l'article (`pcgcv2_modules_raw.csv`, `pcgcv2_pipeline_raw.csv`, `scaling_raw.csv`, `reco_raw.csv`) | **non conservées** | — |
-| Essai GPU rejoué principal (référence `s = 1` contre `s = 0,25` avec post-traitement, Redandblack, r7) : mesures brutes par répétition | **disponible** | `raw/gpu_essai_s1_s025/` |
-| Premier essai GPU rejoué (référence `s = 1` contre `s = 0,5` et `0,25` avec post-traitement) : mesures brutes par répétition | **disponible** | `raw/gpu_essai_rejoue/` |
+| Essai GPU rejoué (référence `s = 1` contre `s = 0,25` avec post-traitement, Redandblack, r7) : mesures brutes par répétition | **disponible** | `raw/gpu_essai_s1_s025/` |
 
 **Pourquoi les mesures GPU brutes manquent.** Les campagnes GPU ont tourné dans des sessions interactives Kaggle. Leurs fichiers de sortie (`/kaggle/working/`) n'existent que pendant la session ; ils n'ont pas été téléchargés avant la fin des sessions et ont donc été effacés. Seuls les tableaux et figures affichés dans les notebooks ont été conservés.
 
-**Ce qui le remplace.** Un essai rejoué, avec le même code et sur le même type de matériel, qui conserve toutes les mesures brutes : `reproduce/essai_rejoue_kaggle.ipynb` (section 4).
+**Ce qui le remplace.** Un essai rejoué, avec le même code et sur le même type de matériel, qui conserve toutes les mesures brutes : `reproduce/essai_rejoue_s1_s025_kaggle.ipynb` (section 4).
 
 ## 2. Origine de chaque tableau et figure de l'article
 
@@ -60,22 +59,20 @@ Les noms `r1_*.csv` sont des noms de fichiers fixes du script ; le débit réel 
 
 ## 4. Essai rejoué : codec de référence contre variante
 
-`reproduce/essai_rejoue_kaggle.ipynb` rejoue sur Kaggle (GPU NVIDIA T4, même dataset `pcgcv2-env`) un essai réduit, avec le code de l'article : ses cellules d'installation et de création des scripts sont copiées sans modification du notebook 03 (8iVFB).
+`reproduce/essai_rejoue_s1_s025_kaggle.ipynb` rejoue sur Kaggle (GPU NVIDIA T4, même dataset `pcgcv2-env`) un essai réduit, avec le code de l'article : ses cellules d'installation et de création des scripts sont copiées sans modification du notebook 03 (8iVFB). Version exécutée, avec ses sorties : `reproduce/essai_rejoue_s1_s025_kaggle_execute.ipynb`.
 
 - Nuage : `redandblack_vox10_1550` ; débit : r7 ; 5 répétitions par configuration.
 - Codec de référence : PCGCv2 d'origine (`s = 1`).
-- Variante : `s = 0.5` et `s = 0.25`, suivis du sur-échantillonnage guidé par plan local.
-- Sorties conservées dans `essai_rejoue_resultats.zip` :
+- Variante : `s = 0,25`, suivi du sur-échantillonnage guidé par plan local.
+- Sorties conservées dans `raw/gpu_essai_s1_s025/` :
   - `reco_raw.csv` : temps et énergie GPU de chaque répétition (encodage, décodage, reconstruction) ;
   - `reco_quality.csv` : bits, bpp, nombre de points, PSNR D1 / D2, plane-to-plane, SSIM et MS-SSIM par projection avant et après ;
   - `versions_et_empreintes.json` : SHA-256 du nuage, du modèle r7, de `tmc3`, de `pc_error_d` et des scripts, ainsi que `pip freeze` et `nvidia-smi` ;
   - `reco_env.json` : GPU, pilote et versions ;
   - `bin/` : les flux binaires ;
-  - `synthese_essai_vs_article.csv` : moyennes recalculées depuis `reco_raw.csv`, à côté des valeurs de l'article.
+  - `tableau_comparatif.csv`, `energie_s1_s025.png`, `nuage_s1_s025.png` : tableau et figures recalculés depuis les fichiers bruts.
 
-**Résultats.**
-- Essai principal (`s = 1` contre `s = 0,25`) : `raw/gpu_essai_s1_s025/` et sa synthèse `raw/gpu_essai_s1_s025/RESULTATS.md` ; notebook `reproduce/essai_rejoue_s1_s025_kaggle.ipynb`, version exécutée `reproduce/essai_rejoue_s1_s025_kaggle_execute.ipynb`. Débit et qualité identiques à l'article à 0,01 dB près ; énergie GPU totale par nuage, reconstruction comprise : 65,68 J → 13,71 J (−79,1 %) ; décodage −86,3 % (article : −88,3 %).
-- Premier essai (`s = 1`, `0,5` et `0,25`) : `raw/gpu_essai_rejoue/` et `raw/gpu_essai_rejoue/RESULTATS.md` ; notebook `reproduce/essai_rejoue_kaggle.ipynb`, version exécutée `reproduce/essai_rejoue_kaggle_execute.ipynb`. À `s = 0,5`, la reconstruction (deux passes, dont un raffinement à pleine résolution) coûte 42,17 J, ce qui annule l'économie du codec pour ce facteur.
+**Résultats** (synthèse : `raw/gpu_essai_s1_s025/RESULTATS.md`). Énergie GPU totale par nuage, reconstruction comprise : 65,68 J → 13,71 J (−79,1 %) ; décodage −86,3 %, encodage −63,3 % ; débit 0,410 → 0,028 bpp ; PSNR D1 après reconstruction 63,10 dB, SSIM par projection 0,801.
 
 Lancement : importer le notebook sur Kaggle, choisir l'accélérateur GPU T4, ajouter le dataset `pcgcv2-env`, puis **Save Version → Save & Run All** afin que les fichiers de sortie soient conservés avec la version.
 

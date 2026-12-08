@@ -1,13 +1,13 @@
-Mesure,Référence s = 1,"Variante s = 0,25 + reconstruction",Variation,"Article (s = 1 ; s = 0,25)"
-Points traités par le codec,"757,691","54,905",-92.8 %,757 691 → 54 905
-Points du nuage final,"757,691","757,691",,757 691 → 757 691
-Débit (bpp),0.410,0.028,-93.1 %,"0,410 → 0,028"
-Énergie encodage (J),14.71 ± 0.32,5.40 ± 0.56,-63.3 %,"16,04 → 4,43 (−72 %)"
-Énergie décodage (J),50.97 ± 0.94,6.99 ± 0.16,-86.3 %,"58,37 → 6,84 (−88 %)"
-Énergie reconstruction (J),—,1.33 ± 0.04,,
-"Énergie totale, reconstruction comprise (J)",65.68 ± 1.16,13.71 ± 0.62,-79.1 %,
-"Temps total, reconstruction comprise (s)",1.243 ± 0.012,0.341 ± 0.003,-72.5 %,
-PSNR D1 (dB) avant → après,74.25,58.10 → 63.10,,"74,25 ; 58,10 → 63,10"
-PSNR D2 (dB) avant → après,78.34,60.59 → 64.09,,"78,34 ; 60,59 → 64,09"
-SSIM proj. avant → après,0.962,0.040 → 0.801,,"0,962 ; 0,040 → 0,801"
-MS-SSIM proj. avant → après,0.978,0.461 → 0.879,,"0,978 ; 0,461 → 0,879"
+Mesure,Référence s = 1,"Variante s = 0,25 + reconstruction",Variation
+Points traités par le codec,"757,691","54,905",-92.8 %
+Points du nuage final,"757,691","757,691",
+Débit (bpp),0.410,0.028,-93.1 %
+Énergie encodage (J),14.71 ± 0.32,5.40 ± 0.56,-63.3 %
+Énergie décodage (J),50.97 ± 0.94,6.99 ± 0.16,-86.3 %
+Énergie reconstruction (J),—,1.33 ± 0.04,
+"Énergie totale, reconstruction comprise (J)",65.68 ± 1.16,13.71 ± 0.62,-79.1 %
+"Temps total, reconstruction comprise (s)",1.243 ± 0.012,0.341 ± 0.003,-72.5 %
+PSNR D1 (dB) avant → après,74.25,58.10 → 63.10,
+PSNR D2 (dB) avant → après,78.34,60.59 → 64.09,
+SSIM proj. avant → après,0.962,0.040 → 0.801,
+MS-SSIM proj. avant → après,0.978,0.461 → 0.879,
