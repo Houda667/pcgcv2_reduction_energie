@@ -1,0 +1,4 @@
+﻿module,type,GMACs,temps (s) ± IC95,énergie CPU estimée (J) ± IC95 [horodatage reconstruit],% énergie CPU (sélection),% temps (sélection),fenêtre moyenne (s),appels/mesure
+dec.08_pruning0,mixed,—,0.0536 ± 0.0052,1.2690 ± 0.1873,3.8,3.6,1.5,28
+dec.13_pruning1,mixed,—,0.2571 ± 0.0326,6.0738 ± 1.2375,18.1,17.3,2.057,8
+dec.18_pruning2,mixed,—,1.1780 ± 0.2420,26.2283 ± 9.6494,78.1,79.1,2.356,2

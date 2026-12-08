@@ -1,0 +1,7 @@
+﻿module,type,GMACs,temps (s) ± IC95,énergie CPU estimée (J) ± IC95 [horodatage reconstruit],% énergie CPU (sélection),% temps (sélection),fenêtre moyenne (s),appels/mesure
+enc.11_sort,mixed,—,0.0034 ± 0.0003,0.0865 ± 0.0182,1.8,1.6,6.002,1681–2016
+enc.12_entropy_enc,cpu,—,0.0308 ± 0.0011,0.7376 ± 0.1354,15.2,14.5,6.019,192–205
+enc.13_coords_tmc3,cpu,—,0.1777 ± 0.0042,4.0296 ± 0.7624,83.0,83.9,6.075,33–35
+dec.01_tmc3_decode+sort,cpu,—,0.1427 ± 0.0111,3.0614 ± 0.5793,81.9,83.1,6.06,39–47
+dec.02_entropy_dec,cpu,—,0.0278 ± 0.0010,0.6470 ± 0.1101,17.3,16.2,6.014,210–225
+dec.03_build_sparse,mixed,—,0.0012 ± 0.0001,0.0309 ± 0.0055,0.8,0.7,6.0,4864–5652

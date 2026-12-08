@@ -1,0 +1,16 @@
+module,side,group,kind,order,gmacs,repeat,input_mode,calls,start_perf_s,end_perf_s
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,1,independent,28,57379.222806421,57380.592922619
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,1,independent,2,57381.325964518,57383.566700414
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,1,independent,8,57384.243558559,57386.173157279
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,2,independent,2,57386.938374889,57389.143843541
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,2,independent,8,57389.668019911,57391.445166269
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,2,independent,28,57391.864389417,57393.116953286
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,3,independent,28,57393.589147874,57394.850955643
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,3,independent,8,57395.352066831,57397.097227388
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,3,independent,2,57397.722268873,57399.728196125
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,4,independent,28,57400.131512021,57401.381899011
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,4,independent,2,57402.075869205,57404.173998888
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,4,independent,8,57404.690172683,57406.33444477
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,5,independent,28,57406.738217866,57408.114244652
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,5,independent,2,57408.817326142,57410.929699011
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,5,independent,8,57411.474581903,57413.186626579

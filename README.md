@@ -107,6 +107,12 @@ La qualité est mesurée par le **PSNR D1 / D2** (comme dans l'article PCGCv2) e
 
 ---
 
+## Reproductibilité
+
+Origine de chaque tableau et figure de l'article, données brutes disponibles (mesures CPU par répétition dans `raw/cpu_wsl/`), commandes de recalcul et essai rejoué : voir [REPRODUCIBILITE.md](REPRODUCIBILITE.md).
+
+---
+
 ## Jeux de données
 
 | Jeu | Nuages | Voxelisation | Résolution PSNR |
@@ -124,6 +130,7 @@ Les nuages ne sont pas inclus dans ce dépôt (licences propres à chaque jeu). 
 ```
 pcgcv2_reduction_energie/
 ├── README.md
+├── REPRODUCIBILITE.md                           # origine des tableaux de l'article, données brutes, commandes
 ├── LICENSE
 ├── requirements.txt
 ├── notebooks/                                   # notebooks Kaggle exécutés (sorties conservées)
@@ -144,6 +151,8 @@ pcgcv2_reduction_energie/
 │   ├── energy/{gpu, cpu_wsl, gpu_cpu_combined}/
 │   ├── scaling_factor/{MVUB, 8iVFB, Owlii}/
 │   └── postprocessing/{MVUB, 8iVFB, Owlii}/
+├── raw/cpu_wsl/r1 … r7/                          # mesures CPU brutes (WSL + HWiNFO64), une ligne par répétition
+├── reproduce/                                   # recalcul des tableaux CPU, essai rejoué sur Kaggle
 ├── docs/                                        # méthodologie détaillée
 └── tools/                                       # extraction des résultats depuis les notebooks
 ```

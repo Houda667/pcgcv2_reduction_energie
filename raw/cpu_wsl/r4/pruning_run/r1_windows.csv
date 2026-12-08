@@ -1,0 +1,16 @@
+module,side,group,kind,order,gmacs,repeat,input_mode,calls,start_perf_s,end_perf_s
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,1,independent,28,36541.011991077,36542.246282675
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,1,independent,2,36542.905015273,36544.917714467
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,1,independent,8,36545.463965765,36547.154669959
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,2,independent,2,36547.782543357,36549.720049851
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,2,independent,8,36550.25169725,36551.940337049
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,2,independent,28,36552.344603449,36553.639355148
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,3,independent,28,36554.052466248,36555.322437447
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,3,independent,8,36555.820480747,36557.439758246
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,3,independent,2,36558.081337346,36560.182637343
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,4,independent,28,36560.662248543,36561.978617342
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,4,independent,2,36562.594947041,36564.516358639
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,4,independent,8,36565.026276039,36566.669364237
+dec.08_pruning0,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,0,nan,5,independent,28,36567.138623036,36568.447799235
+dec.18_pruning2,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,2,nan,5,independent,2,36569.141842234,36571.123074931
+dec.13_pruning1,dec,"Décodeur pruning (top-k, passe par le CPU)",mixed,1,nan,5,independent,8,36571.621898131,36573.247607729

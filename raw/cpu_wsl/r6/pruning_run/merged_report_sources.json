@@ -1,0 +1,50 @@
+{
+  "source_runs": [
+    "/home/labibi/PCGCv2/results_cpu_r6_wsl/recovered_r6_20261108_233026/earlier_run",
+    "/home/labibi/PCGCv2/results_cpu_r6_wsl/recovered_r6_20261108_233026/pruning_run"
+  ],
+  "replaced_modules": [],
+  "matching_settings": [
+    "rate",
+    "device",
+    "cpu",
+    "threads",
+    "rho",
+    "points",
+    "ply_sha256",
+    "checkpoint_sha256",
+    "torch",
+    "minkowski",
+    "repeats",
+    "power_column"
+  ],
+  "method": "retain individual module means and CIs; newer run replaces retried rows; shares recomputed",
+  "scope": "CPU package estimates from separate sessions on the same CPU, point cloud and checkpoint",
+  "limitations": "Energy is an estimate for the Windows host CPU package and includes background activity. Runs used different HWiNFO polling intervals. The 95% interval covers repeat variability, not the timestamp hypothesis or sensor/systematic error. Selection percentages use isolated block means.",
+  "timestamp_reconstruction": {
+    "earlier": {
+      "status": "inferred, not independently verified",
+      "assumption": "The timestamp's fractional digits end in 03, and shorter fractions lost their leading zero(s). Pad the fractional digits on the left to five digits. This is an inference from the log and is not independently verified.",
+      "original_log_path": "/mnt/c/Users/LABIBI/Downloads/r6_A_500ms.csv",
+      "original_log_sha256": "cfbc29cf2ca4ada755e0e2f152a3c96a3e370e7b8989aaa3a30a4e818d9de9c5",
+      "matching_timestamps": 923,
+      "zero_padded_timestamps": 111,
+      "original_timestamp_breaks": 78,
+      "remaining_timestamp_breaks": 0,
+      "candidate_duplicate_power_rows_ignored": 0,
+      "candidate_median_interval_s": 0.49900007247924805
+    },
+    "pruning": {
+      "status": "inferred, not independently verified",
+      "assumption": "The timestamp's fractional digits end in 03, and shorter fractions lost their leading zero(s). Pad the fractional digits on the left to five digits. This is an inference from the log and is not independently verified.",
+      "original_log_path": "/mnt/c/Users/LABIBI/Downloads/r6_B_100ms.csv",
+      "original_log_sha256": "3e6397d3907887f81dacc7e41b4773ef390a3ea56e6f69046923c6253e4923a9",
+      "matching_timestamps": 2554,
+      "zero_padded_timestamps": 264,
+      "original_timestamp_breaks": 249,
+      "remaining_timestamp_breaks": 0,
+      "candidate_duplicate_power_rows_ignored": 0,
+      "candidate_median_interval_s": 0.10899996757507324
+    }
+  }
+}

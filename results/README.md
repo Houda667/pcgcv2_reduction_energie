@@ -4,7 +4,7 @@ Les fichiers de ce dossier ont été **extraits des sorties des notebooks exécu
 
 Exception : `energy/cpu_wsl/tables/energie_cpu_par_module_r1_r7*.csv` a été transcrit depuis la sortie terminal des rapports WSL (`--report --merge-with`, horodatages reconstruits). La transcription a été contrôlée : pour chaque débit et chaque côté, les sommes d'énergie concordent à 0,0005 J près avec le tableau `gpu_cpu_combined/` du notebook.
 
-> **Limite.** Seuls les tableaux *affichés* sont disponibles. Les fichiers bruts par répétition (`pcgcv2_modules_raw.csv`, `pcgcv2_pipeline_raw.csv`, `scaling_raw.csv`, `reco_raw.csv`) ne l'ont pas été en entier et ne figurent pas ici.
+> **Limite.** Seuls les tableaux *affichés* sont disponibles pour les mesures GPU : les fichiers bruts GPU par répétition (`pcgcv2_modules_raw.csv`, `pcgcv2_pipeline_raw.csv`, `scaling_raw.csv`, `reco_raw.csv`) n'ont pas été conservés. Les mesures **CPU** brutes par répétition sont, elles, dans `raw/cpu_wsl/`. Voir [../REPRODUCIBILITE.md](../REPRODUCIBILITE.md).
 
 ## `energy/` — profil énergétique de PCGCv2 (notebook `01`)
 

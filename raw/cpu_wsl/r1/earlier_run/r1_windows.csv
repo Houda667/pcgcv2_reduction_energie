@@ -1,0 +1,31 @@
+module,side,group,kind,order,gmacs,repeat,input_mode,calls,start_perf_s,end_perf_s
+dec.02_entropy_dec,dec,"Codage entropique (torchac, CPU)",cpu,4,nan,1,shared,968,37799.590370098,37805.592549072
+enc.13_coords_tmc3,enc,Coordonnées G-PCC tmc3 (CPU),cpu,2,nan,1,shared,28,37805.631225772,37811.712848905
+enc.12_entropy_enc,enc,"Codage entropique (torchac, CPU)",cpu,1,nan,1,shared,1189,37811.761955205,37817.765916153
+enc.11_sort,enc,Tri des points,mixed,0,nan,1,shared,1680,37817.795927653,37823.798475592
+dec.03_build_sparse,dec,Construction SparseTensor,mixed,5,nan,1,shared,5080,37823.829067892,37829.829165832
+dec.01_tmc3_decode+sort,dec,Coordonnées G-PCC tmc3 (CPU),cpu,3,nan,1,shared,44,37829.858679032,37835.894941981
+dec.02_entropy_dec,dec,"Codage entropique (torchac, CPU)",cpu,4,nan,2,shared,1071,37835.939206282,37841.941580931
+enc.11_sort,enc,Tri des points,mixed,0,nan,2,shared,1800,37841.976603031,37847.978053258
+enc.12_entropy_enc,enc,"Codage entropique (torchac, CPU)",cpu,1,nan,2,shared,1280,37848.011031558,37854.014450955
+dec.03_build_sparse,dec,Construction SparseTensor,mixed,5,nan,2,shared,4755,37854.045808555,37860.046093163
+enc.13_coords_tmc3,enc,Coordonnées G-PCC tmc3 (CPU),cpu,2,nan,2,shared,34,37860.083443063,37866.230678481
+dec.01_tmc3_decode+sort,dec,Coordonnées G-PCC tmc3 (CPU),cpu,3,nan,2,shared,46,37866.277237781,37872.357221801
+dec.03_build_sparse,dec,Construction SparseTensor,mixed,5,nan,3,shared,5814,37872.397822401,37878.398425013
+dec.01_tmc3_decode+sort,dec,Coordonnées G-PCC tmc3 (CPU),cpu,3,nan,3,shared,49,37878.427895013,37884.448057826
+enc.11_sort,enc,Tri des points,mixed,0,nan,3,shared,1916,37884.478264726,37890.480036341
+enc.13_coords_tmc3,enc,Coordonnées G-PCC tmc3 (CPU),cpu,2,nan,3,shared,36,37890.509488741,37896.536748361
+enc.12_entropy_enc,enc,"Codage entropique (torchac, CPU)",cpu,1,nan,3,shared,1406,37896.577119261,37902.580749206
+dec.02_entropy_dec,dec,"Codage entropique (torchac, CPU)",cpu,4,nan,3,shared,1153,37902.609983806,37908.610870233
+dec.03_build_sparse,dec,Construction SparseTensor,mixed,5,nan,4,shared,5384,37908.641122833,37914.641830384
+enc.11_sort,enc,Tri des points,mixed,0,nan,4,shared,1919,37914.672319984,37920.674657502
+dec.01_tmc3_decode+sort,dec,Coordonnées G-PCC tmc3 (CPU),cpu,3,nan,4,shared,48,37920.703480702,37926.726570148
+enc.12_entropy_enc,enc,"Codage entropique (torchac, CPU)",cpu,1,nan,4,shared,1466,37926.772276047,37932.775351648
+enc.13_coords_tmc3,enc,Coordonnées G-PCC tmc3 (CPU),cpu,2,nan,4,shared,38,37932.807123246,37938.952809365
+dec.02_entropy_dec,dec,"Codage entropique (torchac, CPU)",cpu,4,nan,4,shared,1282,37938.993738664,37944.99528075
+dec.01_tmc3_decode+sort,dec,Coordonnées G-PCC tmc3 (CPU),cpu,3,nan,5,shared,49,37945.027254349,37951.130312708
+dec.02_entropy_dec,dec,"Codage entropique (torchac, CPU)",cpu,4,nan,5,shared,1280,37951.159172307,37957.162450375
+enc.12_entropy_enc,enc,"Codage entropique (torchac, CPU)",cpu,1,nan,5,shared,1484,37957.192324975,37963.192646917
+enc.13_coords_tmc3,enc,Coordonnées G-PCC tmc3 (CPU),cpu,2,nan,5,shared,37,37963.221717512,37969.280515573
+enc.11_sort,enc,Tri des points,mixed,0,nan,5,shared,1961,37969.320979872,37975.321775668
+dec.03_build_sparse,dec,Construction SparseTensor,mixed,5,nan,5,shared,5601,37975.354545167,37981.354904237

@@ -1,0 +1,8 @@
+EXPLORATORY CPU ENERGY ESTIMATES
+
+The timestamp's fractional digits end in 03, and shorter fractions lost their leading zero(s). Pad the fractional digits on the left to five digits. This is an inference from the log and is not independently verified.
+
+Energy is an estimate for the Windows host CPU package and includes background activity. Runs used different HWiNFO polling intervals. The 95% interval covers repeat variability, not the timestamp hypothesis or sensor/systematic error. Selection percentages use isolated block means.
+
+The original benchmark windows and power logs were not changed.
+Raw windows, reconstruction counts, log hashes, and methodology are retained inside the earlier_run and pruning_run folders.

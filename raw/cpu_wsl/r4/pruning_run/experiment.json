@@ -1,0 +1,55 @@
+{
+  "rate": "r4",
+  "device": "cpu",
+  "method": "Windows HWiNFO CPU package power integrated over WSL benchmark windows",
+  "cpu": "Intel(R) Core(TM) i7-6700HQ CPU @ 2.60GHz",
+  "linux_kernel": "6.18.54.1-microsoft-standard-WSL2",
+  "torch": "1.8.1+cpu",
+  "minkowski": "0.5.4",
+  "threads": 2,
+  "repeats": 5,
+  "rho": 1.0,
+  "points": 757691,
+  "ply": "/home/labibi/PCGCv2/testdata/redandblack_vox10_1550.ply",
+  "ply_sha256": "7177731811728ca6c1f5471335a4a7899c53b527de5709642e57335bd84a3997",
+  "checkpoint": "r4_0.15bpp.pth",
+  "checkpoint_sha256": "c4f1aba300576c063e3a4ea4bf05c4965e6662e2dd16c4808f4902516f3c094d",
+  "log": "/mnt/c/Users/LABIBI/Downloads/r4_B_100ms.csv",
+  "power_column": "CPU Package Power [W]",
+  "log_period_at_start_s": 0.10850000381469727,
+  "target_window_s": 6.0,
+  "batch_memory_budget_gib": 1.0,
+  "shared_input_windows": "run until target duration, then record actual call count",
+  "module_subset": true,
+  "measured_modules": [
+    "dec.08_pruning0",
+    "dec.13_pruning1",
+    "dec.18_pruning2"
+  ],
+  "reference_types": "cpu/mixed/gpu describe the original GPU pipeline; all calls here execute on CPU",
+  "pruning_inputs": "independent coordinate managers; read-only features and classifier scores shared if row order matches; setup excluded",
+  "pruning_window_preflight": "a real memory-bounded batch must span at least six log intervals plus clock margin before repeats start",
+  "first_clock_anchor": {
+    "wsl_perf_s": 36334.874566358005,
+    "windows_utc_s": 1794151158.543,
+    "uncertainty_s": 0.020315549998049392
+  },
+  "last_clock_anchor": {
+    "wsl_perf_s": 36576.226493476,
+    "windows_utc_s": 1794151399.895,
+    "uncertainty_s": 0.020288350001937943
+  },
+  "source_run_directory": "/home/labibi/PCGCv2/results_cpu_r4_wsl/pruning_r4_20261108_151912",
+  "timestamp_reconstruction": {
+    "status": "inferred, not independently verified",
+    "assumption": "The timestamp's fractional digits end in 03, and shorter fractions lost their leading zero(s). Pad the fractional digits on the left to five digits. This is an inference from the log and is not independently verified.",
+    "original_log_path": "/mnt/c/Users/LABIBI/Downloads/r4_B_100ms.csv",
+    "original_log_sha256": "13ba38b51b7aeb1df41af3de0dfef665bc165aaa894bdc66fda18e4869f9c113",
+    "matching_timestamps": 2849,
+    "zero_padded_timestamps": 282,
+    "original_timestamp_breaks": 268,
+    "remaining_timestamp_breaks": 0,
+    "candidate_duplicate_power_rows_ignored": 0,
+    "candidate_median_interval_s": 0.10899996757507324
+  }
+}

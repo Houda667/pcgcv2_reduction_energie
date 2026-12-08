@@ -1,0 +1,58 @@
+{
+  "rate": "r1",
+  "device": "cpu",
+  "method": "Windows HWiNFO CPU package power integrated over WSL benchmark windows",
+  "cpu": "Intel(R) Core(TM) i7-6700HQ CPU @ 2.60GHz",
+  "linux_kernel": "6.18.54.1-microsoft-standard-WSL2",
+  "torch": "1.8.1+cpu",
+  "minkowski": "0.5.4",
+  "threads": 2,
+  "repeats": 5,
+  "rho": 1.0,
+  "points": 757691,
+  "ply": "/home/labibi/PCGCv2/testdata/redandblack_vox10_1550.ply",
+  "ply_sha256": "7177731811728ca6c1f5471335a4a7899c53b527de5709642e57335bd84a3997",
+  "checkpoint": "r1_0.025bpp.pth",
+  "checkpoint_sha256": "a252833dad6d1f1cf0e1c36913e5abbe851b1d66a0045d91fd4e75a1a631cb35",
+  "log": "/mnt/c/Users/LABIBI/Downloads/r1_A_500ms.csv",
+  "power_column": "CPU Package Power [W]",
+  "log_period_at_start_s": 0.500999927520752,
+  "target_window_s": 6.0,
+  "batch_memory_budget_gib": 0.5,
+  "shared_input_windows": "run until target duration, then record actual call count",
+  "module_subset": true,
+  "measured_modules": [
+    "enc.11_sort",
+    "enc.12_entropy_enc",
+    "enc.13_coords_tmc3",
+    "dec.01_tmc3_decode+sort",
+    "dec.02_entropy_dec",
+    "dec.03_build_sparse"
+  ],
+  "reference_types": "cpu/mixed/gpu describe the original GPU pipeline; all calls here execute on CPU",
+  "pruning_inputs": "independent coordinate managers; read-only features and classifier scores shared if row order matches; setup excluded",
+  "pruning_window_preflight": "a real memory-bounded batch must span at least six log intervals plus clock margin before repeats start",
+  "first_clock_anchor": {
+    "wsl_perf_s": 37581.692126427,
+    "windows_utc_s": 1794152405.36,
+    "uncertainty_s": 0.020290650001261384
+  },
+  "last_clock_anchor": {
+    "wsl_perf_s": 37982.562812339005,
+    "windows_utc_s": 1794152806.232,
+    "uncertainty_s": 0.020309250001009787
+  },
+  "source_run_directory": "/home/labibi/PCGCv2/results_cpu_r1_wsl/missing_r1_20261108_154000",
+  "timestamp_reconstruction": {
+    "status": "inferred, not independently verified",
+    "assumption": "The timestamp's fractional digits end in 03, and shorter fractions lost their leading zero(s). Pad the fractional digits on the left to five digits. This is an inference from the log and is not independently verified.",
+    "original_log_path": "/mnt/c/Users/LABIBI/Downloads/r1_A_500ms.csv",
+    "original_log_sha256": "db696b9fc5e66989f82caa57d22596efae89e98218345a1cbe3a53db3e4c136a",
+    "matching_timestamps": 895,
+    "zero_padded_timestamps": 64,
+    "original_timestamp_breaks": 7,
+    "remaining_timestamp_breaks": 0,
+    "candidate_duplicate_power_rows_ignored": 0,
+    "candidate_median_interval_s": 0.500999927520752
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "method": "Windows HWiNFO CPU package power integrated over WSL benchmark windows",
+  "sensor": "CPU Package Power [W]",
+  "median_log_interval_s": 0.10899996757507324,
+  "duplicate_power_rows_ignored": 0,
+  "timestamp_break_rows": [],
+  "minimum_complete_intervals": 4,
+  "clock_alignment_margin_s": 0.020315549998049392,
+  "scope": "Windows host CPU package",
+  "execution_device": "cpu",
+  "baseline_subtracted": false,
+  "type_column": "original GPU pipeline labels; every module in this experiment runs on CPU",
+  "gmacs": "estimated convolution MACs only; dash means not evaluated for this operation",
+  "percentages": "per encoder or decoder, excluding TOTAL; selection headings use measured blocks only; energy shares require all windows valid",
+  "confidence_intervals": "Student t 95% intervals across repeat means; sensor accuracy and background-load bias are not included",
+  "window_and_calls": "window is mean elapsed batch duration; calls is actual min-max across repeats; exact values in r1_energy_windows.csv",
+  "timestamp_reconstruction": {
+    "status": "inferred, not independently verified",
+    "assumption": "The timestamp's fractional digits end in 03, and shorter fractions lost their leading zero(s). Pad the fractional digits on the left to five digits. This is an inference from the log and is not independently verified.",
+    "original_log_path": "/mnt/c/Users/LABIBI/Downloads/r4_B_100ms.csv",
+    "original_log_sha256": "13ba38b51b7aeb1df41af3de0dfef665bc165aaa894bdc66fda18e4869f9c113",
+    "matching_timestamps": 2849,
+    "zero_padded_timestamps": 282,
+    "original_timestamp_breaks": 268,
+    "remaining_timestamp_breaks": 0,
+    "candidate_duplicate_power_rows_ignored": 0,
+    "candidate_median_interval_s": 0.10899996757507324
+  },
+  "limitations": "Energy is an estimate for the Windows host CPU package and includes background activity. Runs used different HWiNFO polling intervals. The 95% interval covers repeat variability, not the timestamp hypothesis or sensor/systematic error. Selection percentages use isolated block means."
+}
